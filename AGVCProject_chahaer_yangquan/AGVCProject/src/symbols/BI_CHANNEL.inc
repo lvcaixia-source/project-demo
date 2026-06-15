@@ -1,0 +1,13 @@
+DEV_SYMBOL( BI1 ) 	/* BI通道1 */
+DEV_SYMBOL( BI2 ) 	/* BI通道2 */
+DEV_SYMBOL( BI3 ) 	/* BI通道3 */
+DEV_SYMBOL( BI4 ) 	/* BI通道4 */
+DEV_SYMBOL( BI5 ) 	/* BI通道5 */
+DEV_SYMBOL( BI6 ) 	/* BI通道6 */
+DEV_SYMBOL( BI7 ) 	/* BI通道7 */
+DEV_SYMBOL( BI8 ) 	/* BI通道8 */
+DEV_SYMBOL( BI9 ) 	/* BI通道9 */
+DEV_SYMBOL( BI10 ) 	/* BI通道10 */
+DEV_SYMBOL( BI11 ) 	/* BI通道11 */
+DEV_SYMBOL( BI12 ) 	/* BI通道12 */
+DEV_SYMBOL( BI13 ) 	/* BI通道13 */

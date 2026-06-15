@@ -1,0 +1,83 @@
+﻿  dev_symbol.c
+  freq.c
+  meas.c
+  StrategyContrlCode.c
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(285,20): warning C4018: “<”: 有符号/无符号不匹配
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(484,31): warning C4244: “函数”: 从“double”转换到“float”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(513,31): warning C4244: “函数”: 从“double”转换到“float”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(514,27): warning C4244: “函数”: 从“double”转换到“float”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(587,26): warning C4018: “<”: 有符号/无符号不匹配
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(599,26): warning C4018: “<”: 有符号/无符号不匹配
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(615,25): warning C4018: “<”: 有符号/无符号不匹配
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(652,23): warning C4018: “<”: 有符号/无符号不匹配
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(1390,68): warning C4244: “=”: 从“float32_t”转换到“int”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(1531,59): warning C4244: “=”: 从“float”转换到“int”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(1532,57): warning C4244: “=”: 从“float”转换到“int”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(1534,60): warning C4244: “=”: 从“float”转换到“int”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(1619,46): warning C4244: “函数”: 从“double”转换到“float”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(2017,45): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(2171,23): warning C4018: “<”: 有符号/无符号不匹配
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(2186,24): warning C4018: “<”: 有符号/无符号不匹配
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(2198,24): warning C4018: “<”: 有符号/无符号不匹配
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(2970,12): warning C4013: “fabs”未定义；假设外部返回 int
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(4833,48): warning C4244: “函数”: 从“double”转换到“float”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(4848,49): warning C4244: “函数”: 从“double”转换到“float”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(4859,49): warning C4244: “函数”: 从“double”转换到“float”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(5189,94): warning C4244: “函数”: 从“double”转换到“float32_t”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(5251,94): warning C4244: “函数”: 从“double”转换到“float32_t”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(5353,96): warning C4244: “函数”: 从“double”转换到“float32_t”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(5358,99): warning C4244: “函数”: 从“double”转换到“float32_t”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(5403,97): warning C4244: “函数”: 从“double”转换到“float32_t”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(5408,100): warning C4244: “函数”: 从“double”转换到“float32_t”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(5469,49): warning C4244: “函数”: 从“int”转换到“float”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(5470,51): warning C4244: “函数”: 从“int”转换到“float”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(5471,52): warning C4244: “函数”: 从“int”转换到“float”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(5487,75): warning C4244: “函数”: 从“double”转换到“float”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(5488,75): warning C4244: “函数”: 从“double”转换到“float”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(5489,95): warning C4244: “函数”: 从“double”转换到“float”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(5490,101): warning C4244: “函数”: 从“double”转换到“float”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(5491,101): warning C4244: “函数”: 从“double”转换到“float”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(5492,104): warning C4244: “函数”: 从“double”转换到“float”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(5493,77): warning C4244: “函数”: 从“double”转换到“float”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(5498,75): warning C4244: “函数”: 从“double”转换到“float”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(5499,75): warning C4244: “函数”: 从“double”转换到“float”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(5504,77): warning C4244: “函数”: 从“double”转换到“float”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(5511,74): warning C4244: “函数”: 从“double”转换到“float”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(5512,74): warning C4244: “函数”: 从“double”转换到“float”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(5517,76): warning C4244: “函数”: 从“double”转换到“float”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(5523,105): warning C4244: “函数”: 从“int32_t”转换到“float”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(5535,82): warning C4244: “函数”: 从“double”转换到“float32_t”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(5536,88): warning C4244: “函数”: 从“double”转换到“float32_t”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(5537,88): warning C4244: “函数”: 从“double”转换到“float32_t”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(5538,91): warning C4244: “函数”: 从“double”转换到“float32_t”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(5539,73): warning C4244: “函数”: 从“double”转换到“float32_t”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(5540,75): warning C4244: “函数”: 从“double”转换到“float32_t”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(5541,81): warning C4244: “函数”: 从“double”转换到“float32_t”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(5542,73): warning C4244: “函数”: 从“double”转换到“float32_t”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(5543,73): warning C4244: “函数”: 从“double”转换到“float32_t”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(5546,67): warning C4244: “函数”: 从“double”转换到“float32_t”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(5554,67): warning C4244: “函数”: 从“double”转换到“float32_t”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(5562,76): warning C4244: “函数”: 从“double”转换到“float32_t”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(5569,73): warning C4244: “函数”: 从“double”转换到“float32_t”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(5572,68): warning C4244: “函数”: 从“double”转换到“float32_t”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(5588,51): warning C4244: “函数”: 从“double”转换到“float”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(5593,57): warning C4244: “函数”: 从“double”转换到“float”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(5598,52): warning C4244: “函数”: 从“double”转换到“float”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(5607,56): warning C4244: “函数”: 从“double”转换到“float”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(5612,53): warning C4244: “函数”: 从“double”转换到“float”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(5617,55): warning C4244: “函数”: 从“double”转换到“float”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(5622,55): warning C4244: “函数”: 从“double”转换到“float”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(5629,51): warning C4244: “函数”: 从“double”转换到“float”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(5634,57): warning C4244: “函数”: 从“double”转换到“float”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(5639,52): warning C4244: “函数”: 从“double”转换到“float”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(5648,56): warning C4244: “函数”: 从“double”转换到“float”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(5653,53): warning C4244: “函数”: 从“double”转换到“float”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(5658,55): warning C4244: “函数”: 从“double”转换到“float”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(5663,55): warning C4244: “函数”: 从“double”转换到“float”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(6293,57): warning C4244: “函数”: 从“double”转换到“float32_t”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(6295,61): warning C4244: “函数”: 从“double”转换到“float32_t”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(6296,77): warning C4244: “函数”: 从“double”转换到“float32_t”，可能丢失数据
+C:\协控code\AGVCProject_chahaer_yangquan（原始）\AGVCProject\src\StrategyContrlCode.c(6297,77): warning C4244: “函数”: 从“double”转换到“float32_t”，可能丢失数据
+  watch.c
+  正在生成代码...
+  AGVCProject.vcxproj -> C:\协控code\AGVCProject_chahaer_yangquan（原始）\Debug\AGVCProject.exe

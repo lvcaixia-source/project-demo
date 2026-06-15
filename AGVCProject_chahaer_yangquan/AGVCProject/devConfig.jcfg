@@ -1,0 +1,6034 @@
+{
+    "brds": [
+        {
+            "addr": 1,
+            "aiNum": 12,
+            "tmls": [
+                {
+                    "enable": true,
+                    "index": 1,
+                    "type": "AI",
+                    "usage": "ACV"
+                },
+                {
+                    "enable": true,
+                    "index": 2,
+                    "type": "AI",
+                    "usage": "ACV"
+                },
+                {
+                    "enable": true,
+                    "index": 3,
+                    "type": "AI",
+                    "usage": "ACV"
+                },
+                {
+                    "enable": true,
+                    "index": 4,
+                    "type": "AI",
+                    "usage": "ACV"
+                },
+                {
+                    "enable": true,
+                    "index": 5,
+                    "type": "AI",
+                    "usage": "ACV"
+                },
+                {
+                    "enable": true,
+                    "index": 6,
+                    "type": "AI",
+                    "usage": "ACV"
+                },
+                {
+                    "enable": true,
+                    "index": 7,
+                    "type": "AI",
+                    "usage": "ACV"
+                },
+                {
+                    "enable": true,
+                    "index": 8,
+                    "type": "AI",
+                    "usage": "ACV"
+                },
+                {
+                    "enable": true,
+                    "index": 9,
+                    "type": "AI",
+                    "usage": "ACV"
+                },
+                {
+                    "enable": true,
+                    "index": 10,
+                    "type": "AI",
+                    "usage": "ACV"
+                },
+                {
+                    "enable": true,
+                    "index": 11,
+                    "type": "AI",
+                    "usage": "ACV"
+                },
+                {
+                    "enable": true,
+                    "index": 12,
+                    "type": "AI",
+                    "usage": "ACV"
+                }
+            ],
+            "type": "AI"
+        },
+        {
+            "addr": 2,
+            "biNum": 13,
+            "boNum": 5,
+            "tmls": [
+                {
+                    "enable": true,
+                    "index": 1,
+                    "type": "BI"
+                },
+                {
+                    "enable": true,
+                    "index": 2,
+                    "type": "BI"
+                },
+                {
+                    "enable": true,
+                    "index": 3,
+                    "type": "BI"
+                },
+                {
+                    "enable": true,
+                    "index": 4,
+                    "type": "BI"
+                },
+                {
+                    "enable": true,
+                    "index": 5,
+                    "type": "BI"
+                },
+                {
+                    "enable": true,
+                    "index": 6,
+                    "type": "BI"
+                },
+                {
+                    "enable": true,
+                    "index": 7,
+                    "type": "BI"
+                },
+                {
+                    "enable": true,
+                    "index": 8,
+                    "type": "BI"
+                },
+                {
+                    "enable": true,
+                    "index": 9,
+                    "type": "BI"
+                },
+                {
+                    "enable": true,
+                    "index": 10,
+                    "type": "BI"
+                },
+                {
+                    "enable": true,
+                    "index": 11,
+                    "type": "BI"
+                },
+                {
+                    "enable": true,
+                    "index": 12,
+                    "type": "BI"
+                },
+                {
+                    "enable": true,
+                    "index": 13,
+                    "type": "BI"
+                },
+                {
+                    "enable": true,
+                    "index": 14,
+                    "type": "BO"
+                },
+                {
+                    "enable": true,
+                    "index": 15,
+                    "type": "BO"
+                },
+                {
+                    "enable": true,
+                    "index": 16,
+                    "type": "BO"
+                },
+                {
+                    "enable": true,
+                    "index": 17,
+                    "type": "BO"
+                },
+                {
+                    "enable": true,
+                    "index": 18,
+                    "type": "BO"
+                }
+            ],
+            "type": "IO"
+        }
+    ],
+    "gseRx": [
+        {
+            "appId": 8193,
+            "confRev": 1,
+            "datSet": "TEMPLATEPIGO/LLN0$dsGOOSE1",
+            "dstMac": "01-0C-CD-01-20-01",
+            "entries": [
+                {
+                    "desc": "本侧协控MO",
+                    "enable": 1,
+                    "tmlTyp": "MI",
+                    "type": "INT"
+                },
+                {
+                    "desc": "本侧协控硬件故障MO",
+                    "enable": 1,
+                    "tmlTyp": "MI",
+                    "type": "INT"
+                },
+                {
+                    "desc": "本侧协控通讯故障MO",
+                    "enable": 1,
+                    "tmlTyp": "MI",
+                    "type": "INT"
+                },
+                {
+                    "desc": "本侧协控检修MO",
+                    "enable": 1,
+                    "tmlTyp": "MI",
+                    "type": "INT"
+                }
+            ],
+            "goId": "TEMPLATEPIGO/LLN0$GO$gocb1",
+            "gocbRef": "TEMPLATEPIGO/LLN0$GO$gocb1",
+            "maxTime": 5000,
+            "portA": 1,
+            "portB": 2,
+            "vlanId": 1,
+            "vlanPri": 4
+        }
+    ],
+    "gseTx": [
+        {
+            "appId": 8193,
+            "confRev": 1,
+            "datSet": "TEMPLATEPIGO/LLN0$dsGOOSE1",
+            "dstMac": "01-0C-CD-01-20-01",
+            "entries": [
+                {
+                    "desc": "本侧协控MO",
+                    "enable": 1,
+                    "mapChn": 1,
+                    "tmlTyp": "MO",
+                    "type": "INT"
+                },
+                {
+                    "desc": "本侧协控硬件故障MO",
+                    "enable": 1,
+                    "mapChn": 2,
+                    "tmlTyp": "MO",
+                    "type": "INT"
+                },
+                {
+                    "desc": "本侧协控通讯故障MO",
+                    "enable": 1,
+                    "mapChn": 3,
+                    "tmlTyp": "MO",
+                    "type": "INT"
+                },
+                {
+                    "desc": "本侧协控检修MO",
+                    "enable": 1,
+                    "mapChn": 4,
+                    "tmlTyp": "MO",
+                    "type": "INT"
+                }
+            ],
+            "goId": "TEMPLATEPIGO/LLN0$GO$gocb1",
+            "gocbRef": "TEMPLATEPIGO/LLN0$GO$gocb1",
+            "maxTime": 5000,
+            "portA": 1,
+            "portB": 2,
+            "vlanId": 1,
+            "vlanPri": 4
+        },
+        {
+            "appId": 8194,
+            "confRev": 1,
+            "datSet": "TEMPLATEPIGO/LLN0$dsGOOSE2",
+            "dstMac": "01-0C-CD-01-20-02",
+            "entries": [
+                {
+                    "desc": "子控1有功设置MO",
+                    "enable": 1,
+                    "mapChn": 96,
+                    "tmlTyp": "MO",
+                    "type": "FLOAT"
+                },
+                {
+                    "desc": "子控1无功设置MO",
+                    "enable": 1,
+                    "mapChn": 97,
+                    "tmlTyp": "MO",
+                    "type": "FLOAT"
+                },
+                {
+                    "desc": "子控2有功设置MO",
+                    "enable": 1,
+                    "mapChn": 98,
+                    "tmlTyp": "MO",
+                    "type": "FLOAT"
+                },
+                {
+                    "desc": "子控2无功设置MO",
+                    "enable": 1,
+                    "mapChn": 99,
+                    "tmlTyp": "MO",
+                    "type": "FLOAT"
+                },
+                {
+                    "desc": "子控3有功设置MO",
+                    "enable": 1,
+                    "mapChn": 100,
+                    "tmlTyp": "MO",
+                    "type": "FLOAT"
+                },
+                {
+                    "desc": "子控3无功设置MO",
+                    "enable": 1,
+                    "mapChn": 101,
+                    "tmlTyp": "MO",
+                    "type": "FLOAT"
+                },
+                {
+                    "desc": "子控4有功设置MO",
+                    "enable": 1,
+                    "mapChn": 102,
+                    "tmlTyp": "MO",
+                    "type": "FLOAT"
+                },
+                {
+                    "desc": "子控4无功设置MO",
+                    "enable": 1,
+                    "mapChn": 103,
+                    "tmlTyp": "MO",
+                    "type": "FLOAT"
+                }
+            ],
+            "goId": "TEMPLATEPIGO/LLN0$GO$gocb2",
+            "gocbRef": "TEMPLATEPIGO/LLN0$GO$gocb2",
+            "maxTime": 5000,
+            "portA": 1,
+            "portB": 2,
+            "vlanId": 1,
+            "vlanPri": 4
+        }
+    ],
+    "icd": {
+        "fixs": [
+            {
+                "dss": [
+                    {
+                        "dsName": "dsDin",
+                        "entries": [
+                            "CTRL_YX_Ind8@YX$GGIO$4@YC#168"
+                        ]
+                    }
+                ],
+                "id": "CTRLSIG"
+            }
+        ],
+        "mods": [
+            {
+                "dss": [
+                    {
+                        "entries": [
+                            "PCS_GSETX_AO05@1@MO#5",
+                            "PCS_GSETX_AO06@1@MO#6",
+                            "PCS_GSETX_AO07@1@MO#7",
+                            "PCS_GSETX_AO08@1@MO#8",
+                            "PCS_GSETX_AO09@1@MO#9",
+                            "PCS_GSETX_AO10@1@MO#10",
+                            "PCS_GSETX_AO11@1@MO#11",
+                            "PCS_GSETX_AO01@1@MO#122",
+                            "PCS_GSETX_AO02@1@MO#123",
+                            "PCS_GSETX_AO04@1@MO#124",
+                            "PCS_GSETX_AO01@2@MO#125",
+                            "PCS_GSETX_AO02@2@MO#126",
+                            "PCS_GSETX_AO04@2@MO#127"
+                        ],
+                        "name": "GOOSE发布1"
+                    }
+                ],
+                "id": "G1GSETX",
+                "lns": [
+                    {
+                        "id": "PCS_GSETX",
+                        "name": "PMS_Sub1_1输出"
+                    },
+                    {
+                        "id": "PCS_GSETX",
+                        "name": "PMS_Sub1_2输出"
+                    }
+                ]
+            },
+            {
+                "dss": [
+                    {
+                        "entries": [
+                            "PCS_GSERX_AIE08@1@MI#26",
+                            "PCS_GSERX_AIE09@1@MI#27",
+                            "PCS_GSERX_AIE04@1@MI#143",
+                            "PCS_GSERX_AIE05@1@MI#144",
+                            "PCS_GSERX_AIE06@1@MI#145",
+                            "PCS_GSERX_AIE07@1@MI#146",
+                            "PCS_GSERX_AIE10@1@MI#147",
+                            "PCS_GSERX_AIE11@1@MI#148",
+                            "PCS_GSERX_AIE02@1@MI#149",
+                            "PCS_GSERX_AIE13@1@MI#150",
+                            "PCS_GSERX_AIE14@1@MI#151",
+                            "PCS_GSERX_AIE15@1@MI#152",
+                            "PCS_GSERX_AIE02@2@MI#153",
+                            "PCS_GSERX_AIE04@2@MI#154",
+                            "PCS_GSERX_AIE05@2@MI#155",
+                            "PCS_GSERX_AIE06@2@MI#156",
+                            "PCS_GSERX_AIE07@2@MI#157",
+                            "PCS_GSERX_AIE08@2@MI#158",
+                            "PCS_GSERX_AIE09@2@MI#159",
+                            "PCS_GSERX_AIE13@2@MI#160",
+                            "PCS_GSERX_AIE14@2@MI#161",
+                            "PCS_GSERX_AIE15@2@MI#162"
+                        ],
+                        "name": ""
+                    }
+                ],
+                "id": "G1GSERX",
+                "lns": [
+                    {
+                        "id": "PCS_GSERX",
+                        "name": "PMS_Sub1_1输入"
+                    },
+                    {
+                        "id": "PCS_GSERX",
+                        "name": "PMS_Sub1_2输入"
+                    }
+                ]
+            },
+            {
+                "dss": [
+                    {
+                        "entries": [
+                        ],
+                        "name": "测量遥信1"
+                    },
+                    {
+                        "entries": [
+                        ],
+                        "name": "测量遥信2"
+                    }
+                ],
+                "id": "MEASSIG",
+                "lns": [
+                ]
+            },
+            {
+                "dss": [
+                    {
+                        "entries": [
+                            "PCS_CMD_PSet@1@YT#9",
+                            "PCS_CMD_QSet@1@YT#11",
+                            "PCS_CMD_PowerOnSet@1@YT#1"
+                        ],
+                        "name": "遥设命令1"
+                    },
+                    {
+                        "entries": [
+                        ],
+                        "name": "遥设命令2"
+                    }
+                ],
+                "id": "CTRLCMD",
+                "lns": [
+                    {
+                        "id": "PCS_CMD",
+                        "name": "PCS遥设1"
+                    }
+                ]
+            }
+        ]
+    },
+    "iec104": {
+        "caddr": 0,
+        "connNum": 1,
+        "ctrlNum": 3,
+        "ctrls": [
+            {
+                "addr": 100,
+                "dtype": "CSEF",
+                "mapSig": 1,
+                "mapSigTyp": "YT"
+            },
+            {
+                "addr": 101,
+                "dtype": "CSEF",
+                "mapSig": 9,
+                "mapSigTyp": "YT"
+            },
+            {
+                "addr": 102,
+                "dtype": "CSEF",
+                "mapSig": 11,
+                "mapSigTyp": "YT"
+            }
+        ],
+        "k": 12,
+        "measNum": 7,
+        "meass": [
+            {
+                "addr": 1,
+                "dtype": "MMEF",
+                "mapSig": 16,
+                "mapSigTyp": "YC"
+            },
+            {
+                "addr": 2,
+                "dtype": "MMEF",
+                "mapSig": 17,
+                "mapSigTyp": "YC"
+            },
+            {
+                "addr": 3,
+                "dtype": "MMEF",
+                "mapSig": 18,
+                "mapSigTyp": "YC"
+            },
+            {
+                "addr": 4,
+                "dtype": "MMEF",
+                "mapSig": 19,
+                "mapSigTyp": "YC"
+            },
+            {
+                "addr": 5,
+                "dtype": "MMEF",
+                "mapSig": 20,
+                "mapSigTyp": "YC"
+            },
+            {
+                "addr": 6,
+                "dtype": "MMEF",
+                "mapSig": 21,
+                "mapSigTyp": "YC"
+            },
+            {
+                "addr": 7,
+                "dtype": "MMEF",
+                "mapSig": 22,
+                "mapSigTyp": "YC"
+            }
+        ],
+        "port": 2404,
+        "t0": 30,
+        "t1": 15,
+        "t2": 10,
+        "t3": 20,
+        "w": 8,
+        "ycchg": 0,
+        "ymcyc": 0,
+        "yxchg": 2,
+        "zsync": 0
+    },
+    "lais": [
+        {
+            "mapTml": 1,
+            "name": "AI通道1",
+            "uid": "AI1"
+        },
+        {
+            "mapTml": 2,
+            "name": "AI通道2",
+            "uid": "AI2"
+        },
+        {
+            "mapTml": 3,
+            "name": "AI通道3",
+            "uid": "AI3"
+        },
+        {
+            "mapTml": 4,
+            "name": "AI通道4",
+            "uid": "AI4"
+        },
+        {
+            "mapTml": 5,
+            "name": "AI通道5",
+            "uid": "AI5"
+        },
+        {
+            "mapTml": 6,
+            "name": "AI通道6",
+            "uid": "AI6"
+        },
+        {
+            "mapTml": 7,
+            "name": "AI通道7",
+            "uid": "AI7"
+        },
+        {
+            "mapTml": 8,
+            "name": "AI通道8",
+            "uid": "AI8"
+        },
+        {
+            "mapTml": 9,
+            "name": "AI通道9",
+            "uid": "AI9"
+        },
+        {
+            "mapTml": 10,
+            "name": "AI通道10",
+            "uid": "AI10"
+        },
+        {
+            "mapTml": 11,
+            "name": "AI通道11",
+            "uid": "AI11"
+        },
+        {
+            "mapTml": 12,
+            "name": "AI通道12",
+            "uid": "AI12"
+        }
+    ],
+    "lbis": [
+        {
+            "mapTml": 1,
+            "name": "BI通道1",
+            "uid": "BI1"
+        },
+        {
+            "mapTml": 2,
+            "name": "BI通道2",
+            "uid": "BI2"
+        },
+        {
+            "mapTml": 3,
+            "name": "BI通道3",
+            "uid": "BI3"
+        },
+        {
+            "mapTml": 4,
+            "name": "BI通道4",
+            "uid": "BI4"
+        },
+        {
+            "mapTml": 5,
+            "name": "BI通道5",
+            "uid": "BI5"
+        },
+        {
+            "mapTml": 6,
+            "name": "BI通道6",
+            "uid": "BI6"
+        },
+        {
+            "mapTml": 7,
+            "name": "BI通道7",
+            "uid": "BI7"
+        },
+        {
+            "mapTml": 8,
+            "name": "BI通道8",
+            "uid": "BI8"
+        },
+        {
+            "mapTml": 9,
+            "name": "BI通道9",
+            "uid": "BI9"
+        },
+        {
+            "mapTml": 10,
+            "name": "BI通道10",
+            "uid": "BI10"
+        },
+        {
+            "mapTml": 11,
+            "name": "BI通道11",
+            "uid": "BI11"
+        },
+        {
+            "mapTml": 12,
+            "name": "BI通道12",
+            "uid": "BI12"
+        },
+        {
+            "mapTml": 13,
+            "name": "BI通道13",
+            "uid": "BI13"
+        }
+    ],
+    "lbos": [
+        {
+            "name": "BO通道1",
+            "uid": "BO1"
+        },
+        {
+            "name": "BO通道2",
+            "uid": "BO2"
+        },
+        {
+            "name": "BO通道3",
+            "uid": "BO3"
+        },
+        {
+            "name": "BO通道4",
+            "uid": "BO4"
+        },
+        {
+            "name": "BO通道5",
+            "uid": "BO5"
+        }
+    ],
+    "lmis": [
+        {
+            "name": "功能策略启停调度MI",
+            "uid": "Dispatch_SSTMI"
+        },
+        {
+            "name": "测试模式MI",
+            "uid": "Dispatch_TestModeMI"
+        },
+        {
+            "name": "测试频率MI",
+            "uid": "Dispatch_TsetSysFrefMI"
+        },
+        {
+            "name": "测试模式增负荷MI",
+            "uid": "Dispatch_TestModeIncrMI"
+        },
+        {
+            "name": "测试模式减负荷MI",
+            "uid": "Dispatch_TsetModeRedcMI"
+        },
+        {
+            "name": "增负荷步长MI",
+            "uid": "Dispatch_TestModeIncrStepMI"
+        },
+        {
+            "name": "减负荷步长MI",
+            "uid": "Dispatch_TsetModeRedcStepMI"
+        },
+        {
+            "name": "模拟频率监测模式MI",
+            "uid": "Dispatch_TsetAFMMI"
+        },
+        {
+            "name": "有功调度MI",
+            "uid": "Dispatch_PrefMI"
+        },
+        {
+            "name": "电压调度MI",
+            "uid": "Dispatch_VrefMI"
+        },
+        {
+            "name": "无功调度MI",
+            "uid": "Dispatch_QrefMI"
+        },
+        {
+            "name": "调度来源MI",
+            "uid": "Dispatch_SourceMI"
+        },
+        {
+            "name": "精准性切负荷调度MI",
+            "uid": "Dispatch_Load_shedMI"
+        },
+        {
+            "name": "一次调频调度MI",
+            "uid": "Dispatch_PfmrefMI"
+        },
+        {
+            "name": "功率因数调度MI",
+            "uid": "Dispatch_PfcrefMI"
+        },
+        {
+            "name": "系统有功MI",
+            "uid": "Station_PMI"
+        },
+        {
+            "name": "系统无功MI",
+            "uid": "Station_QMI"
+        },
+        {
+            "name": "系统电压MI",
+            "uid": "Station_VMI"
+        },
+        {
+            "name": "系统频率MI",
+            "uid": "Station_FMI"
+        },
+        {
+            "name": "变压器容限MI",
+            "uid": "Station_MaxTransformerSMI"
+        },
+        {
+            "name": "站用电MI",
+            "uid": "Station_StationUsedPowerMI"
+        },
+        {
+            "mapGseTml": 1,
+            "name": "对侧主备状态MI",
+            "uid": "OsScstatuYXMI"
+        },
+        {
+            "mapGseTml": 2,
+            "name": "对侧硬件故障MI",
+            "uid": "OsHwfatYXMI"
+        },
+        {
+            "mapGseTml": 3,
+            "name": "对侧通讯故障MI",
+            "uid": "OsComfatYXMI"
+        },
+        {
+            "mapGseTml": 4,
+            "name": "对侧检修MI",
+            "uid": "OsOverhaulYXMI"
+        },
+        {
+            "name": "PMS1有功调度MI",
+            "uid": "Dispatch_PMS1PrefMI"
+        },
+        {
+            "name": "PMS1无功调度MI",
+            "uid": "Dispatch_PMS1QrefMI"
+        },
+        {
+            "name": "PMS1有功MI",
+            "uid": "PMS1_PMI"
+        },
+        {
+            "name": "PMS1无功MI",
+            "uid": "PMS1_QMI"
+        },
+        {
+            "name": "PMS1充电能力MI",
+            "uid": "PMS1_ChargecabMI"
+        },
+        {
+            "name": "PMS1放电能力MI",
+            "uid": "PMS1_DischargecabMI"
+        },
+        {
+            "name": "PMS1可增无功MI",
+            "uid": "PMS1_MaxIncreasableQMI"
+        },
+        {
+            "name": "PMS1可减无功MI",
+            "uid": "PMS1_MaxDecreasableQMI"
+        },
+        {
+            "name": "PMS1SOCMI",
+            "uid": "PMS1_SOCMI"
+        },
+        {
+            "name": "PMS2有功调度MI",
+            "uid": "Dispatch_PMS2PrefMI"
+        },
+        {
+            "name": "PMS2无功调度MI",
+            "uid": "Dispatch_PMS2QrefMI"
+        },
+        {
+            "name": "PMS2有功MI",
+            "uid": "PMS2_PMI"
+        },
+        {
+            "name": "PMS2无功MI",
+            "uid": "PMS2_QMI"
+        },
+        {
+            "name": "PMS2充电能力MI",
+            "uid": "PMS2_ChargecabMI"
+        },
+        {
+            "name": "PMS2放电能力MI",
+            "uid": "PMS2_DischargecabMI"
+        },
+        {
+            "name": "PMS2可增无功MI",
+            "uid": "PMS2_MaxIncreasableQMI"
+        },
+        {
+            "name": "PMS2可减无功MI",
+            "uid": "PMS2_MaxDecreasableQMI"
+        },
+        {
+            "name": "PMS2SOCMI",
+            "uid": "PMS2_SOCMI"
+        },
+        {
+            "name": "PMS3有功调度MI",
+            "uid": "Dispatch_PMS3PrefMI"
+        },
+        {
+            "name": "PMS3无功调度MI",
+            "uid": "Dispatch_PMS3QrefMI"
+        },
+        {
+            "name": "PMS3有功MI",
+            "uid": "PMS3_PMI"
+        },
+        {
+            "name": "PMS3无功MI",
+            "uid": "PMS3_QMI"
+        },
+        {
+            "name": "PMS3充电能力MI",
+            "uid": "PMS3_ChargecabMI"
+        },
+        {
+            "name": "PMS3放电能力MI",
+            "uid": "PMS3_DischargecabMI"
+        },
+        {
+            "name": "PMS3可增无功MI",
+            "uid": "PMS3_MaxIncreasableQMI"
+        },
+        {
+            "name": "PMS3可减无功MI",
+            "uid": "PMS3_MaxDecreasableQMI"
+        },
+        {
+            "name": "PMS3SOCMI",
+            "uid": "PMS3_SOCMI"
+        },
+        {
+            "name": "PMS4有功调度MI",
+            "uid": "Dispatch_PMS4PrefMI"
+        },
+        {
+            "name": "PMS4无功调度MI",
+            "uid": "Dispatch_PMS4QrefMI"
+        },
+        {
+            "name": "PMS4有功MI",
+            "uid": "PMS4_PMI"
+        },
+        {
+            "name": "PMS4无功MI",
+            "uid": "PMS4_QMI"
+        },
+        {
+            "name": "PMS4充电能力MI",
+            "uid": "PMS4_ChargecabMI"
+        },
+        {
+            "name": "PMS4放电能力MI",
+            "uid": "PMS4_DischargecabMI"
+        },
+        {
+            "name": "PMS4可增无功MI",
+            "uid": "PMS4_MaxIncreasableQMI"
+        },
+        {
+            "name": "PMS4可减无功MI",
+            "uid": "PMS4_MaxDecreasableQMI"
+        },
+        {
+            "name": "PMS4SOCMI",
+            "uid": "PMS4_SOCMI"
+        },
+        {
+            "name": "PMS5有功调度MI",
+            "uid": "Dispatch_PMS5PrefMI"
+        },
+        {
+            "name": "PMS5无功调度MI",
+            "uid": "Dispatch_PMS5QrefMI"
+        },
+        {
+            "name": "PMS5有功MI",
+            "uid": "PMS5_PMI"
+        },
+        {
+            "name": "PMS5无功MI",
+            "uid": "PMS5_QMI"
+        },
+        {
+            "name": "PMS5充电能力MI",
+            "uid": "PMS5_ChargecabMI"
+        },
+        {
+            "name": "PMS5放电能力MI",
+            "uid": "PMS5_DischargecabMI"
+        },
+        {
+            "name": "PMS5可增无功MI",
+            "uid": "PMS5_MaxIncreasableQMI"
+        },
+        {
+            "name": "PMS5可减无功MI",
+            "uid": "PMS5_MaxDecreasableQMI"
+        },
+        {
+            "name": "PMS5SOCMI",
+            "uid": "PMS5_SOCMI"
+        },
+        {
+            "name": "PMS6有功调度MI",
+            "uid": "Dispatch_PMS6PrefMI"
+        },
+        {
+            "name": "PMS6无功调度MI",
+            "uid": "Dispatch_PMS6QrefMI"
+        },
+        {
+            "name": "PMS6有功MI",
+            "uid": "PMS6_PMI"
+        },
+        {
+            "name": "PMS6无功MI",
+            "uid": "PMS6_QMI"
+        },
+        {
+            "name": "PMS6充电能力MI",
+            "uid": "PMS6_ChargecabMI"
+        },
+        {
+            "name": "PMS6放电能力MI",
+            "uid": "PMS6_DischargecabMI"
+        },
+        {
+            "name": "PMS6可增无功MI",
+            "uid": "PMS6_MaxIncreasableQMI"
+        },
+        {
+            "name": "PMS6可减无功MI",
+            "uid": "PMS6_MaxDecreasableQMI"
+        },
+        {
+            "name": "PMS6SOCMI",
+            "uid": "PMS6_SOCMI"
+        },
+        {
+            "name": "PMS7有功调度MI",
+            "uid": "Dispatch_PMS7PrefMI"
+        },
+        {
+            "name": "PMS7无功调度MI",
+            "uid": "Dispatch_PMS7QrefMI"
+        },
+        {
+            "name": "PMS7有功MI",
+            "uid": "PMS7_PMI"
+        },
+        {
+            "name": "PMS7无功MI",
+            "uid": "PMS7_QMI"
+        },
+        {
+            "name": "PMS7充电能力MI",
+            "uid": "PMS7_ChargecabMI"
+        },
+        {
+            "name": "PMS7放电能力MI",
+            "uid": "PMS7_DischargecabMI"
+        },
+        {
+            "name": "PMS7可增无功MI",
+            "uid": "PMS7_MaxIncreasableQMI"
+        },
+        {
+            "name": "PMS7可减无功MI",
+            "uid": "PMS7_MaxDecreasableQMI"
+        },
+        {
+            "name": "PMS7SOCMI",
+            "uid": "PMS7_SOCMI"
+        },
+        {
+            "name": "PMS8有功调度MI",
+            "uid": "Dispatch_PMS8PrefMI"
+        },
+        {
+            "name": "PMS8无功调度MI",
+            "uid": "Dispatch_PMS8QrefMI"
+        },
+        {
+            "name": "PMS8有功MI",
+            "uid": "PMS8_PMI"
+        },
+        {
+            "name": "PMS8无功MI",
+            "uid": "PMS8_QMI"
+        },
+        {
+            "name": "PMS8充电能力MI",
+            "uid": "PMS8_ChargecabMI"
+        },
+        {
+            "name": "PMS8放电能力MI",
+            "uid": "PMS8_DischargecabMI"
+        },
+        {
+            "name": "PMS8可增无功MI",
+            "uid": "PMS8_MaxIncreasableQMI"
+        },
+        {
+            "name": "PMS8可减无功MI",
+            "uid": "PMS8_MaxDecreasableQMI"
+        },
+        {
+            "name": "PMS8SOCMI",
+            "uid": "PMS8_SOCMI"
+        },
+        {
+            "name": "PMS9有功调度MI",
+            "uid": "Dispatch_PMS9PrefMI"
+        },
+        {
+            "name": "PMS9无功调度MI",
+            "uid": "Dispatch_PMS9QrefMI"
+        },
+        {
+            "name": "PMS9有功MI",
+            "uid": "PMS9_PMI"
+        },
+        {
+            "name": "PMS9无功MI",
+            "uid": "PMS9_QMI"
+        },
+        {
+            "name": "PMS9充电能力MI",
+            "uid": "PMS9_ChargecabMI"
+        },
+        {
+            "name": "PMS9放电能力MI",
+            "uid": "PMS9_DischargecabMI"
+        },
+        {
+            "name": "PMS9可增无功MI",
+            "uid": "PMS9_MaxIncreasableQMI"
+        },
+        {
+            "name": "PMS9可减无功MI",
+            "uid": "PMS9_MaxDecreasableQMI"
+        },
+        {
+            "name": "PMS9SOCMI",
+            "uid": "PMS9_SOCMI"
+        },
+        {
+            "name": "PMS10有功调度MI",
+            "uid": "Dispatch_PMS10PrefMI"
+        },
+        {
+            "name": "PMS10无功调度MI",
+            "uid": "Dispatch_PMS10QrefMI"
+        },
+        {
+            "name": "PMS10有功MI",
+            "uid": "PMS10_PMI"
+        },
+        {
+            "name": "PMS10无功MI",
+            "uid": "PMS10_QMI"
+        },
+        {
+            "name": "PMS10充电能力MI",
+            "uid": "PMS10_ChargecabMI"
+        },
+        {
+            "name": "PMS10放电能力MI",
+            "uid": "PMS10_DischargecabMI"
+        },
+        {
+            "name": "PMS10可增无功MI",
+            "uid": "PMS10_MaxIncreasableQMI"
+        },
+        {
+            "name": "PMS10可减无功MI",
+            "uid": "PMS10_MaxDecreasableQMI"
+        },
+        {
+            "name": "PMS10SOCMI",
+            "uid": "PMS10_SOCMI"
+        },
+        {
+            "name": "PMS11有功调度MI",
+            "uid": "Dispatch_PMS11PrefMI"
+        },
+        {
+            "name": "PMS11无功调度MI",
+            "uid": "Dispatch_PMS11QrefMI"
+        },
+        {
+            "name": "PMS11有功MI",
+            "uid": "PMS11_PMI"
+        },
+        {
+            "name": "PMS11无功MI",
+            "uid": "PMS11_QMI"
+        },
+        {
+            "name": "PMS11充电能力MI",
+            "uid": "PMS11_ChargecabMI"
+        },
+        {
+            "name": "PMS11放电能力MI",
+            "uid": "PMS11_DischargecabMI"
+        },
+        {
+            "name": "PMS11可增无功MI",
+            "uid": "PMS11_MaxIncreasableQMI"
+        },
+        {
+            "name": "PMS11可减无功MI",
+            "uid": "PMS11_MaxDecreasableQMI"
+        },
+        {
+            "name": "PMS11SOCMI",
+            "uid": "PMS11_SOCMI"
+        },
+        {
+            "name": "PMS12有功调度MI",
+            "uid": "Dispatch_PMS12PrefMI"
+        },
+        {
+            "name": "PMS12无功调度MI",
+            "uid": "Dispatch_PMS12QrefMI"
+        },
+        {
+            "name": "PMS12有功MI",
+            "uid": "PMS12_PMI"
+        },
+        {
+            "name": "PMS12无功MI",
+            "uid": "PMS12_QMI"
+        },
+        {
+            "name": "PMS12充电能力MI",
+            "uid": "PMS12_ChargecabMI"
+        },
+        {
+            "name": "PMS12放电能力MI",
+            "uid": "PMS12_DischargecabMI"
+        },
+        {
+            "name": "PMS12可增无功MI",
+            "uid": "PMS12_MaxIncreasableQMI"
+        },
+        {
+            "name": "PMS12可减无功MI",
+            "uid": "PMS12_MaxDecreasableQMI"
+        },
+        {
+            "name": "PMS12SOCMI",
+            "uid": "PMS12_SOCMI"
+        },
+        {
+            "name": "PMS13有功调度MI",
+            "uid": "Dispatch_PMS13PrefMI"
+        },
+        {
+            "name": "PMS13无功调度MI",
+            "uid": "Dispatch_PMS13QrefMI"
+        },
+        {
+            "name": "PMS13有功MI",
+            "uid": "PMS13_PMI"
+        },
+        {
+            "name": "PMS13无功MI",
+            "uid": "PMS13_QMI"
+        },
+        {
+            "name": "PMS13充电能力MI",
+            "uid": "PMS13_ChargecabMI"
+        },
+        {
+            "name": "PMS13放电能力MI",
+            "uid": "PMS13_DischargecabMI"
+        },
+        {
+            "name": "PMS13可增无功MI",
+            "uid": "PMS13_MaxIncreasableQMI"
+        },
+        {
+            "name": "PMS13可减无功MI",
+            "uid": "PMS13_MaxDecreasableQMI"
+        },
+        {
+            "name": "PMS13SOCMI",
+            "uid": "PMS13_SOCMI"
+        },
+        {
+            "name": "PCS1有功MI",
+            "uid": "PCS1_PMI"
+        },
+        {
+            "name": "PCS1无功MI",
+            "uid": "PCS1_QMI"
+        },
+        {
+            "name": "PCS1充电能力MI",
+            "uid": "PCS1_ChargecabMI"
+        },
+        {
+            "name": "PCS1放电能力MI",
+            "uid": "PCS1_DischargecabMI"
+        },
+        {
+            "name": "PCS1可增无功MI",
+            "uid": "PCS1_MaxIncreasableQMI"
+        },
+        {
+            "name": "PCS1可减无功MI",
+            "uid": "PCS1_MaxDecreasableQMI"
+        },
+        {
+            "name": "SOC1MI",
+            "uid": "BMS1_SOCMI"
+        },
+        {
+            "name": "PCS1故障MI",
+            "uid": "PCS1_FaultMI"
+        },
+        {
+            "name": "PCS1停机MI",
+            "uid": "PCS1_StopMI"
+        },
+        {
+            "name": "PCS1运行MI",
+            "uid": "PCS1_RunMI"
+        },
+        {
+            "name": "PCS2有功MI",
+            "uid": "PCS2_PMI"
+        },
+        {
+            "name": "PCS2无功MI",
+            "uid": "PCS2_QMI"
+        },
+        {
+            "name": "PCS2充电能力MI",
+            "uid": "PCS2_ChargecabMI"
+        },
+        {
+            "name": "PCS2放电能力MI",
+            "uid": "PCS2_DischargecabMI"
+        },
+        {
+            "name": "PCS2可增无功MI",
+            "uid": "PCS2_MaxIncreasableQMI"
+        },
+        {
+            "name": "PCS2可减无功MI",
+            "uid": "PCS2_MaxDecreasableQMI"
+        },
+        {
+            "name": "SOC2MI",
+            "uid": "BMS2_SOCMI"
+        },
+        {
+            "name": "PCS2故障MI",
+            "uid": "PCS2_FaultMI"
+        },
+        {
+            "name": "PCS2停机MI",
+            "uid": "PCS2_StopMI"
+        },
+        {
+            "name": "PCS2运行MI",
+            "uid": "PCS2_RunMI"
+        },
+        {
+            "name": "PCS3有功MI",
+            "uid": "PCS3_PMI"
+        },
+        {
+            "name": "PCS3无功MI",
+            "uid": "PCS3_QMI"
+        },
+        {
+            "name": "PCS3充电能力MI",
+            "uid": "PCS3_ChargecabMI"
+        },
+        {
+            "name": "PCS3放电能力MI",
+            "uid": "PCS3_DischargecabMI"
+        },
+        {
+            "name": "PCS3可增无功MI",
+            "uid": "PCS3_MaxIncreasableQMI"
+        },
+        {
+            "name": "PCS3可减无功MI",
+            "uid": "PCS3_MaxDecreasableQMI"
+        },
+        {
+            "name": "SOC3MI",
+            "uid": "BMS3_SOCMI"
+        },
+        {
+            "name": "PCS3故障MI",
+            "uid": "PCS3_FaultMI"
+        },
+        {
+            "name": "PCS3停机MI",
+            "uid": "PCS3_StopMI"
+        },
+        {
+            "name": "PCS3运行MI",
+            "uid": "PCS3_RunMI"
+        },
+        {
+            "name": "PCS4有功MI",
+            "uid": "PCS4_PMI"
+        },
+        {
+            "name": "PCS4无功MI",
+            "uid": "PCS4_QMI"
+        },
+        {
+            "name": "PCS4充电能力MI",
+            "uid": "PCS4_ChargecabMI"
+        },
+        {
+            "name": "PCS4放电能力MI",
+            "uid": "PCS4_DischargecabMI"
+        },
+        {
+            "name": "PCS4可增无功MI",
+            "uid": "PCS4_MaxIncreasableQMI"
+        },
+        {
+            "name": "PCS4可减无功MI",
+            "uid": "PCS4_MaxDecreasableQMI"
+        },
+        {
+            "name": "SOC4MI",
+            "uid": "BMS4_SOCMI"
+        },
+        {
+            "name": "PCS4故障MI",
+            "uid": "PCS4_FaultMI"
+        },
+        {
+            "name": "PCS4停机MI",
+            "uid": "PCS4_StopMI"
+        },
+        {
+            "name": "PCS4运行MI",
+            "uid": "PCS4_RunMI"
+        },
+        {
+            "name": "PCS5有功MI",
+            "uid": "PCS5_PMI"
+        },
+        {
+            "name": "PCS5无功MI",
+            "uid": "PCS5_QMI"
+        },
+        {
+            "name": "PCS5充电能力MI",
+            "uid": "PCS5_ChargecabMI"
+        },
+        {
+            "name": "PCS5放电能力MI",
+            "uid": "PCS5_DischargecabMI"
+        },
+        {
+            "name": "PCS5可增无功MI",
+            "uid": "PCS5_MaxIncreasableQMI"
+        },
+        {
+            "name": "PCS5可减无功MI",
+            "uid": "PCS5_MaxDecreasableQMI"
+        },
+        {
+            "name": "SOC5MI",
+            "uid": "BMS5_SOCMI"
+        },
+        {
+            "name": "PCS5故障MI",
+            "uid": "PCS5_FaultMI"
+        },
+        {
+            "name": "PCS5停机MI",
+            "uid": "PCS5_StopMI"
+        },
+        {
+            "name": "PCS5运行MI",
+            "uid": "PCS5_RunMI"
+        },
+        {
+            "name": "PCS6有功MI",
+            "uid": "PCS6_PMI"
+        },
+        {
+            "name": "PCS6无功MI",
+            "uid": "PCS6_QMI"
+        },
+        {
+            "name": "PCS6充电能力MI",
+            "uid": "PCS6_ChargecabMI"
+        },
+        {
+            "name": "PCS6放电能力MI",
+            "uid": "PCS6_DischargecabMI"
+        },
+        {
+            "name": "PCS6可增无功MI",
+            "uid": "PCS6_MaxIncreasableQMI"
+        },
+        {
+            "name": "PCS6可减无功MI",
+            "uid": "PCS6_MaxDecreasableQMI"
+        },
+        {
+            "name": "SOC6MI",
+            "uid": "BMS6_SOCMI"
+        },
+        {
+            "name": "PCS6故障MI",
+            "uid": "PCS6_FaultMI"
+        },
+        {
+            "name": "PCS6停机MI",
+            "uid": "PCS6_StopMI"
+        },
+        {
+            "name": "PCS6运行MI",
+            "uid": "PCS6_RunMI"
+        },
+        {
+            "name": "PCS7有功MI",
+            "uid": "PCS7_PMI"
+        },
+        {
+            "name": "PCS7无功MI",
+            "uid": "PCS7_QMI"
+        },
+        {
+            "name": "PCS7充电能力MI",
+            "uid": "PCS7_ChargecabMI"
+        },
+        {
+            "name": "PCS7放电能力MI",
+            "uid": "PCS7_DischargecabMI"
+        },
+        {
+            "name": "PCS7可增无功MI",
+            "uid": "PCS7_MaxIncreasableQMI"
+        },
+        {
+            "name": "PCS7可减无功MI",
+            "uid": "PCS7_MaxDecreasableQMI"
+        },
+        {
+            "name": "SOC7MI",
+            "uid": "BMS7_SOCMI"
+        },
+        {
+            "name": "PCS7故障MI",
+            "uid": "PCS7_FaultMI"
+        },
+        {
+            "name": "PCS7停机MI",
+            "uid": "PCS7_StopMI"
+        },
+        {
+            "name": "PCS7运行MI",
+            "uid": "PCS7_RunMI"
+        },
+        {
+            "name": "PCS8有功MI",
+            "uid": "PCS8_PMI"
+        },
+        {
+            "name": "PCS8无功MI",
+            "uid": "PCS8_QMI"
+        },
+        {
+            "name": "PCS8充电能力MI",
+            "uid": "PCS8_ChargecabMI"
+        },
+        {
+            "name": "PCS8放电能力MI",
+            "uid": "PCS8_DischargecabMI"
+        },
+        {
+            "name": "PCS8可增无功MI",
+            "uid": "PCS8_MaxIncreasableQMI"
+        },
+        {
+            "name": "PCS8可减无功MI",
+            "uid": "PCS8_MaxDecreasableQMI"
+        },
+        {
+            "name": "SOC8MI",
+            "uid": "BMS8_SOCMI"
+        },
+        {
+            "name": "PCS8故障MI",
+            "uid": "PCS8_FaultMI"
+        },
+        {
+            "name": "PCS8停机MI",
+            "uid": "PCS8_StopMI"
+        },
+        {
+            "name": "PCS8运行MI",
+            "uid": "PCS8_RunMI"
+        },
+        {
+            "name": "PCS9有功MI",
+            "uid": "PCS9_PMI"
+        },
+        {
+            "name": "PCS9无功MI",
+            "uid": "PCS9_QMI"
+        },
+        {
+            "name": "PCS9充电能力MI",
+            "uid": "PCS9_ChargecabMI"
+        },
+        {
+            "name": "PCS9放电能力MI",
+            "uid": "PCS9_DischargecabMI"
+        },
+        {
+            "name": "PCS9可增无功MI",
+            "uid": "PCS9_MaxIncreasableQMI"
+        },
+        {
+            "name": "PCS9可减无功MI",
+            "uid": "PCS9_MaxDecreasableQMI"
+        },
+        {
+            "name": "SOC9MI",
+            "uid": "BMS9_SOCMI"
+        },
+        {
+            "name": "PCS9故障MI",
+            "uid": "PCS9_FaultMI"
+        },
+        {
+            "name": "PCS9停机MI",
+            "uid": "PCS9_StopMI"
+        },
+        {
+            "name": "PCS9运行MI",
+            "uid": "PCS9_RunMI"
+        },
+        {
+            "name": "PCS10有功MI",
+            "uid": "PCS10_PMI"
+        },
+        {
+            "name": "PCS10无功MI",
+            "uid": "PCS10_QMI"
+        },
+        {
+            "name": "PCS10充电能力MI",
+            "uid": "PCS10_ChargecabMI"
+        },
+        {
+            "name": "PCS10放电能力MI",
+            "uid": "PCS10_DischargecabMI"
+        },
+        {
+            "name": "PCS10可增无功MI",
+            "uid": "PCS10_MaxIncreasableQMI"
+        },
+        {
+            "name": "PCS10可减无功MI",
+            "uid": "PCS10_MaxDecreasableQMI"
+        },
+        {
+            "name": "SOC10MI",
+            "uid": "BMS10_SOCMI"
+        },
+        {
+            "name": "PCS10故障MI",
+            "uid": "PCS10_FaultMI"
+        },
+        {
+            "name": "PCS10停机MI",
+            "uid": "PCS10_StopMI"
+        },
+        {
+            "name": "PCS10运行MI",
+            "uid": "PCS10_RunMI"
+        },
+        {
+            "name": "PCS11有功MI",
+            "uid": "PCS11_PMI"
+        },
+        {
+            "name": "PCS11无功MI",
+            "uid": "PCS11_QMI"
+        },
+        {
+            "name": "PCS11充电能力MI",
+            "uid": "PCS11_ChargecabMI"
+        },
+        {
+            "name": "PCS11放电能力MI",
+            "uid": "PCS11_DischargecabMI"
+        },
+        {
+            "name": "PCS11可增无功MI",
+            "uid": "PCS11_MaxIncreasableQMI"
+        },
+        {
+            "name": "PCS11可减无功MI",
+            "uid": "PCS11_MaxDecreasableQMI"
+        },
+        {
+            "name": "SOC11MI",
+            "uid": "BMS11_SOCMI"
+        },
+        {
+            "name": "PCS11故障MI",
+            "uid": "PCS11_FaultMI"
+        },
+        {
+            "name": "PCS11停机MI",
+            "uid": "PCS11_StopMI"
+        },
+        {
+            "name": "PCS11运行MI",
+            "uid": "PCS11_RunMI"
+        },
+        {
+            "name": "PCS12有功MI",
+            "uid": "PCS12_PMI"
+        },
+        {
+            "name": "PCS12无功MI",
+            "uid": "PCS12_QMI"
+        },
+        {
+            "name": "PCS12充电能力MI",
+            "uid": "PCS12_ChargecabMI"
+        },
+        {
+            "name": "PCS12放电能力MI",
+            "uid": "PCS12_DischargecabMI"
+        },
+        {
+            "name": "PCS12可增无功MI",
+            "uid": "PCS12_MaxIncreasableQMI"
+        },
+        {
+            "name": "PCS12可减无功MI",
+            "uid": "PCS12_MaxDecreasableQMI"
+        },
+        {
+            "name": "SOC12MI",
+            "uid": "BMS12_SOCMI"
+        },
+        {
+            "name": "PCS12故障MI",
+            "uid": "PCS12_FaultMI"
+        },
+        {
+            "name": "PCS12停机MI",
+            "uid": "PCS12_StopMI"
+        },
+        {
+            "name": "PCS12运行MI",
+            "uid": "PCS12_RunMI"
+        },
+        {
+            "name": "PCS13有功MI",
+            "uid": "PCS13_PMI"
+        },
+        {
+            "name": "PCS13无功MI",
+            "uid": "PCS13_QMI"
+        },
+        {
+            "name": "PCS13充电能力MI",
+            "uid": "PCS13_ChargecabMI"
+        },
+        {
+            "name": "PCS13放电能力MI",
+            "uid": "PCS13_DischargecabMI"
+        },
+        {
+            "name": "PCS13可增无功MI",
+            "uid": "PCS13_MaxIncreasableQMI"
+        },
+        {
+            "name": "PCS13可减无功MI",
+            "uid": "PCS13_MaxDecreasableQMI"
+        },
+        {
+            "name": "SOC13MI",
+            "uid": "BMS13_SOCMI"
+        },
+        {
+            "name": "PCS13故障MI",
+            "uid": "PCS13_FaultMI"
+        },
+        {
+            "name": "PCS13停机MI",
+            "uid": "PCS13_StopMI"
+        },
+        {
+            "name": "PCS13运行MI",
+            "uid": "PCS13_RunMI"
+        }
+    ],
+    "lmos": [
+        {
+            "dzone": 0,
+            "name": "本侧协控MO",
+            "uid": "ScstatuYXMO"
+        },
+        {
+            "dzone": 0,
+            "name": "本侧协控硬件故障MO",
+            "uid": "HwfatYXMO"
+        },
+        {
+            "dzone": 0,
+            "name": "本侧协控通讯故障MO",
+            "uid": "ComfatYXMO"
+        },
+        {
+            "dzone": 0,
+            "name": "本侧协控检修MO",
+            "uid": "OverhaulYXMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS1有功MO",
+            "uid": "PMS1_PMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS1无功MO",
+            "uid": "PMS1_QMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS1充电能力MO",
+            "uid": "PMS1_ChargecabMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS1放电能力MO",
+            "uid": "PMS1_DischargecabMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS1可增无功MO",
+            "uid": "PMS1_MaxIncreasableQMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS1可减无功MO",
+            "uid": "PMS1_MaxDecreasableQMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS1SOCMO",
+            "uid": "PMS1_SOCMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS2有功MO",
+            "uid": "PMS2_PMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS2无功MO",
+            "uid": "PMS2_QMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS2充电能力MO",
+            "uid": "PMS2_ChargecabMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS2放电能力MO",
+            "uid": "PMS2_DischargecabMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS2可增无功MO",
+            "uid": "PMS2_MaxIncreasableQMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS2可减无功MO",
+            "uid": "PMS2_MaxDecreasableQMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS2SOCMO",
+            "uid": "PMS2_SOCMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS3有功MO",
+            "uid": "PMS3_PMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS3无功MO",
+            "uid": "PMS3_QMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS3充电能力MO",
+            "uid": "PMS3_ChargecabMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS3放电能力MO",
+            "uid": "PMS3_DischargecabMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS3可增无功MO",
+            "uid": "PMS3_MaxIncreasableQMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS3可减无功MO",
+            "uid": "PMS3_MaxDecreasableQMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS3SOCMO",
+            "uid": "PMS3_SOCMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS4有功MO",
+            "uid": "PMS4_PMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS4无功MO",
+            "uid": "PMS4_QMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS4充电能力MO",
+            "uid": "PMS4_ChargecabMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS4放电能力MO",
+            "uid": "PMS4_DischargecabMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS4可增无功MO",
+            "uid": "PMS4_MaxIncreasableQMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS4可减无功MO",
+            "uid": "PMS4_MaxDecreasableQMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS4SOCMO",
+            "uid": "PMS4_SOCMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS5有功MO",
+            "uid": "PMS5_PMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS5无功MO",
+            "uid": "PMS5_QMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS5充电能力MO",
+            "uid": "PMS5_ChargecabMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS5放电能力MO",
+            "uid": "PMS5_DischargecabMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS5可增无功MO",
+            "uid": "PMS5_MaxIncreasableQMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS5可减无功MO",
+            "uid": "PMS5_MaxDecreasableQMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS5SOCMO",
+            "uid": "PMS5_SOCMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS6有功MO",
+            "uid": "PMS6_PMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS6无功MO",
+            "uid": "PMS6_QMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS6充电能力MO",
+            "uid": "PMS6_ChargecabMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS6放电能力MO",
+            "uid": "PMS6_DischargecabMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS6可增无功MO",
+            "uid": "PMS6_MaxIncreasableQMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS6可减无功MO",
+            "uid": "PMS6_MaxDecreasableQMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS6SOCMO",
+            "uid": "PMS6_SOCMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS7有功MO",
+            "uid": "PMS7_PMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS7无功MO",
+            "uid": "PMS7_QMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS7充电能力MO",
+            "uid": "PMS7_ChargecabMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS7放电能力MO",
+            "uid": "PMS7_DischargecabMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS7可增无功MO",
+            "uid": "PMS7_MaxIncreasableQMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS7可减无功MO",
+            "uid": "PMS7_MaxDecreasableQMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS7SOCMO",
+            "uid": "PMS7_SOCMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS8有功MO",
+            "uid": "PMS8_PMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS8无功MO",
+            "uid": "PMS8_QMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS8充电能力MO",
+            "uid": "PMS8_ChargecabMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS8放电能力MO",
+            "uid": "PMS8_DischargecabMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS8可增无功MO",
+            "uid": "PMS8_MaxIncreasableQMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS8可减无功MO",
+            "uid": "PMS8_MaxDecreasableQMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS8SOCMO",
+            "uid": "PMS8_SOCMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS9有功MO",
+            "uid": "PMS9_PMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS9无功MO",
+            "uid": "PMS9_QMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS9充电能力MO",
+            "uid": "PMS9_ChargecabMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS9放电能力MO",
+            "uid": "PMS9_DischargecabMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS9可增无功MO",
+            "uid": "PMS9_MaxIncreasableQMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS9可减无功MO",
+            "uid": "PMS9_MaxDecreasableQMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS9SOCMO",
+            "uid": "PMS9_SOCMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS10有功MO",
+            "uid": "PMS10_PMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS10无功MO",
+            "uid": "PMS10_QMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS10充电能力MO",
+            "uid": "PMS10_ChargecabMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS10放电能力MO",
+            "uid": "PMS10_DischargecabMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS10可增无功MO",
+            "uid": "PMS10_MaxIncreasableQMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS10可减无功MO",
+            "uid": "PMS10_MaxDecreasableQMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS10SOCMO",
+            "uid": "PMS10_SOCMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS11有功MO",
+            "uid": "PMS11_PMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS11无功MO",
+            "uid": "PMS11_QMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS11充电能力MO",
+            "uid": "PMS11_ChargecabMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS11放电能力MO",
+            "uid": "PMS11_DischargecabMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS11可增无功MO",
+            "uid": "PMS11_MaxIncreasableQMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS11可减无功MO",
+            "uid": "PMS11_MaxDecreasableQMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS11SOCMO",
+            "uid": "PMS11_SOCMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS12有功MO",
+            "uid": "PMS12_PMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS12无功MO",
+            "uid": "PMS12_QMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS12充电能力MO",
+            "uid": "PMS12_ChargecabMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS12放电能力MO",
+            "uid": "PMS12_DischargecabMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS12可增无功MO",
+            "uid": "PMS12_MaxIncreasableQMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS12可减无功MO",
+            "uid": "PMS12_MaxDecreasableQMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS12SOCMO",
+            "uid": "PMS12_SOCMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS13有功MO",
+            "uid": "PMS13_PMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS13无功MO",
+            "uid": "PMS13_QMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS13充电能力MO",
+            "uid": "PMS13_ChargecabMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS13放电能力MO",
+            "uid": "PMS13_DischargecabMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS13可增无功MO",
+            "uid": "PMS13_MaxIncreasableQMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS13可减无功MO",
+            "uid": "PMS13_MaxDecreasableQMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PMS13SOCMO",
+            "uid": "PMS13_SOCMO"
+        },
+        {
+            "dzone": 0,
+            "name": "子控1有功设置MO",
+            "uid": "PMS1_PrefMO"
+        },
+        {
+            "dzone": 0,
+            "name": "子控1无功设置MO",
+            "uid": "PMS1_QrefMO"
+        },
+        {
+            "dzone": 0,
+            "name": "子控2有功设置MO",
+            "uid": "PMS2_PrefMO"
+        },
+        {
+            "dzone": 0,
+            "name": "子控2无功设置MO",
+            "uid": "PMS2_QrefMO"
+        },
+        {
+            "dzone": 0,
+            "name": "子控3有功设置MO",
+            "uid": "PMS3_PrefMO"
+        },
+        {
+            "dzone": 0,
+            "name": "子控3无功设置MO",
+            "uid": "PMS3_QrefMO"
+        },
+        {
+            "dzone": 0,
+            "name": "子控4有功设置MO",
+            "uid": "PMS4_PrefMO"
+        },
+        {
+            "dzone": 0,
+            "name": "子控4无功设置MO",
+            "uid": "PMS4_QrefMO"
+        },
+        {
+            "dzone": 0,
+            "name": "子控5有功设置MO",
+            "uid": "PMS5_PrefMO"
+        },
+        {
+            "dzone": 0,
+            "name": "子控5无功设置MO",
+            "uid": "PMS5_QrefMO"
+        },
+        {
+            "dzone": 0,
+            "name": "子控6有功设置MO",
+            "uid": "PMS6_PrefMO"
+        },
+        {
+            "dzone": 0,
+            "name": "子控6无功设置MO",
+            "uid": "PMS6_QrefMO"
+        },
+        {
+            "dzone": 0,
+            "name": "子控7有功设置MO",
+            "uid": "PMS7_PrefMO"
+        },
+        {
+            "dzone": 0,
+            "name": "子控7无功设置MO",
+            "uid": "PMS7_QrefMO"
+        },
+        {
+            "dzone": 0,
+            "name": "子控8有功设置MO",
+            "uid": "PMS8_PrefMO"
+        },
+        {
+            "dzone": 0,
+            "name": "子控8无功设置MO",
+            "uid": "PMS8_QrefMO"
+        },
+        {
+            "dzone": 0,
+            "name": "子控9有功设置MO",
+            "uid": "PMS9_PrefMO"
+        },
+        {
+            "dzone": 0,
+            "name": "子控9无功设置MO",
+            "uid": "PMS9_QrefMO"
+        },
+        {
+            "dzone": 0,
+            "name": "子控10有功设置MO",
+            "uid": "PMS10_PrefMO"
+        },
+        {
+            "dzone": 0,
+            "name": "子控10无功设置MO",
+            "uid": "PMS10_QrefMO"
+        },
+        {
+            "dzone": 0,
+            "name": "子控11有功设置MO",
+            "uid": "PMS11_PrefMO"
+        },
+        {
+            "dzone": 0,
+            "name": "子控11无功设置MO",
+            "uid": "PMS11_QrefMO"
+        },
+        {
+            "dzone": 0,
+            "name": "子控12有功设置MO",
+            "uid": "PMS12_PrefMO"
+        },
+        {
+            "dzone": 0,
+            "name": "子控12无功设置MO",
+            "uid": "PMS12_QrefMO"
+        },
+        {
+            "dzone": 0,
+            "name": "子控13有功设置MO",
+            "uid": "PMS13_PrefMO"
+        },
+        {
+            "dzone": 0,
+            "name": "子控13无功设置MO",
+            "uid": "PMS13_QrefMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PCS1有功设置MO",
+            "uid": "PCS1_PrefMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PCS1无功设置MO",
+            "uid": "PCS1_QrefMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PCS1启停设置MO",
+            "uid": "PCS1_SSTMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PCS2有功设置MO",
+            "uid": "PCS2_PrefMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PCS2无功设置MO",
+            "uid": "PCS2_QrefMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PCS2启停设置MO",
+            "uid": "PCS2_SSTMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PCS3有功设置MO",
+            "uid": "PCS3_PrefMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PCS3无功设置MO",
+            "uid": "PCS3_QrefMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PCS3启停设置MO",
+            "uid": "PCS3_SSTMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PCS4有功设置MO",
+            "uid": "PCS4_PrefMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PCS4无功设置MO",
+            "uid": "PCS4_QrefMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PCS4启停设置MO",
+            "uid": "PCS4_SSTMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PCS5有功设置MO",
+            "uid": "PCS5_PrefMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PCS5无功设置MO",
+            "uid": "PCS5_QrefMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PCS5启停设置MO",
+            "uid": "PCS5_SSTMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PCS6有功设置MO",
+            "uid": "PCS6_PrefMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PCS6无功设置MO",
+            "uid": "PCS6_QrefMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PCS6启停设置MO",
+            "uid": "PCS6_SSTMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PCS7有功设置MO",
+            "uid": "PCS7_PrefMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PCS7无功设置MO",
+            "uid": "PCS7_QrefMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PCS7启停设置MO",
+            "uid": "PCS7_SSTMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PCS8有功设置MO",
+            "uid": "PCS8_PrefMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PCS8无功设置MO",
+            "uid": "PCS8_QrefMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PCS8启停设置MO",
+            "uid": "PCS8_SSTMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PCS9有功设置MO",
+            "uid": "PCS9_PrefMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PCS9无功设置MO",
+            "uid": "PCS9_QrefMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PCS9启停设置MO",
+            "uid": "PCS9_SSTMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PCS10有功设置MO",
+            "uid": "PCS10_PrefMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PCS10无功设置MO",
+            "uid": "PCS10_QrefMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PCS10启停设置MO",
+            "uid": "PCS10_SSTMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PCS11有功设置MO",
+            "uid": "PCS11_PrefMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PCS11无功设置MO",
+            "uid": "PCS11_QrefMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PCS11启停设置MO",
+            "uid": "PCS11_SSTMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PCS12有功设置MO",
+            "uid": "PCS12_PrefMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PCS12无功设置MO",
+            "uid": "PCS12_QrefMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PCS12启停设置MO",
+            "uid": "PCS12_SSTMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PCS13有功设置MO",
+            "uid": "PCS13_PrefMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PCS13无功设置MO",
+            "uid": "PCS13_QrefMO"
+        },
+        {
+            "dzone": 0,
+            "name": "PCS13启停设置MO",
+            "uid": "PCS13_SSTMO"
+        }
+    ],
+    "mms": {
+        "sigs": [
+            {
+                "mapIdx": 9,
+                "mapTyp": "YT",
+                "ref": "CTRL/PCSGGIO1.PSet"
+            },
+            {
+                "mapIdx": 11,
+                "mapTyp": "YT",
+                "ref": "CTRL/PCSGGIO1.QSet"
+            },
+            {
+                "mapIdx": 1,
+                "mapTyp": "YT",
+                "ref": "CTRL/PCSGGIO1.PowerOnSet"
+            },
+            {
+                "mapIdx": 168,
+                "mapTyp": "YC",
+                "ref": "CTRL/YXGGIO4.Ind8"
+            }
+        ]
+    },
+    "setUser": {
+        "setNum": 73,
+        "sets": [
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "name": "测试模式",
+                "uid": "Set_TestMode",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "name": "测试运行时间",
+                "uid": "Set_TestModeTime",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "测试最大可充",
+                "uid": "Set_Testchargemax",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "测试最大可放",
+                "uid": "Set_Testdischargemax",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "name": "测试功率基准接口传入",
+                "uid": "Set_P0Hmi",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "测试功率基准",
+                "uid": "Set_P0setdam",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "变压器变比",
+                "uid": "Set_TransRatio",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "有功调度指令",
+                "uid": "Set_Dispatch_Pref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "电压调度指令",
+                "uid": "Set_Dispatch_Vref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "无功调度指令",
+                "uid": "Set_Dispatch_Qref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "调度指令来源",
+                "uid": "Set_Dispatch_Source",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "精准性切负荷指令",
+                "uid": "Set_Dispatch_Load_shed",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "快频指令",
+                "uid": "Set_Dispatch_Pfmref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "name": "功能策略启停",
+                "uid": "Set_SST",
+                "unit": ""
+            },
+            {
+                "defval": 5.605193857299268e-45,
+                "dtype": "FLOAT",
+                "name": "测试频率",
+                "uid": "Set_TsetSysF",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "name": "主控使能",
+                "uid": "MSTEN",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "name": "子控使能",
+                "uid": "SUBEN",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "name": "受控设备总数",
+                "uid": "NumberSum",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "name": "子控标识号",
+                "uid": "SUBNumber",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "name": "AGC投退",
+                "uid": "AGCEN",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "name": "AVC投退",
+                "uid": "AVCEN",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "name": "PFM投退",
+                "uid": "PFMEN",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "name": "PFC投退",
+                "uid": "PFCMEN",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "name": "滑差闭锁投退",
+                "uid": "Set_SlipFEN",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "name": "频率异常保护投退",
+                "uid": "Set_AbnmlFflag",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "name": "大频差支撑投退",
+                "uid": "Set_Lfds",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "name": "惯量支撑投退",
+                "uid": "Set_Ispe",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "name": "远方使能",
+                "uid": "Remote",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "name": "就地使能",
+                "uid": "Local",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "name": "按容量分发",
+                "uid": "BY_Cap",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "name": "均分分发",
+                "uid": "BY_Avg",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "V_KP",
+                "uid": "Set_V_KP",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "V_KI",
+                "uid": "Set_V_KI",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "V_KD",
+                "uid": "Set_V_KD",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "P_KP",
+                "uid": "Set_P_KP",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "P_KI",
+                "uid": "Set_P_KI",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "P_KD",
+                "uid": "Set_P_KD",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "Q_KP",
+                "uid": "Set_Q_KP",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "Q_KI",
+                "uid": "Set_Q_KI",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "Q_KD",
+                "uid": "Set_Q_KD",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "变压器容量",
+                "uid": "Transformercap",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "损耗系数",
+                "uid": "Losscoefficient",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "有功占比",
+                "uid": "ActP_prop",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "name": "主备切换下发控制",
+                "uid": "Switch_SC",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "有功超调限值",
+                "uid": "Set_OverThold",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "AGC调度考核偏差",
+                "uid": "Set_AgcErr",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "调频死区",
+                "uid": "Set_Fsys_death",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "调差率",
+                "uid": "Set_Fsys_Adjustrate",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "一次调频死区上限",
+                "uid": "Set_Fsys_deathH",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "一次调频死区下限",
+                "uid": "Set_Fsys_deathL",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "大频差死区上限",
+                "uid": "Set_Lfds_deathH",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "大频差死区下限",
+                "uid": "Set_Lfds_deathL",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "大频差反向滞回定值",
+                "uid": "Set_Lfds_fset",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "惯量支撑频率死区",
+                "uid": "Set_IspeFsys_death",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "惯量支撑有功误差率",
+                "uid": "Set_IspeFPErr",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "name": "惯量时间常数",
+                "uid": "Set_IspeTJ",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "惯量频率变化率",
+                "uid": "Set_IspeFsysDiff",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "整站额定有功",
+                "uid": "Set_IspePstation",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "滑差闭锁值",
+                "uid": "Set_SFthreld",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "频率异常上限值",
+                "uid": "Set_AbfH",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "频率异常下限值",
+                "uid": "Set_AbfL",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "有功最大限值",
+                "uid": "Set_FsysMax",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "有功最小限值",
+                "uid": "Set_FsysMin",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "惯量支撑有功最大限值",
+                "uid": "Set_IspeF_Pmax",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "惯量支撑有功最小限值",
+                "uid": "Set_IspeF_Pmin",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "电压最大限值",
+                "uid": "Set_VsysMax",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "电压最小限值",
+                "uid": "Set_VsysMin",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "无功最大限值",
+                "uid": "Set_QsysMax",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "无功最小限值",
+                "uid": "Set_QsysMin",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "电压考核偏差",
+                "uid": "Set_VltoErr",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "无功考核偏差",
+                "uid": "Set_AvcErr",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "电压超调限值",
+                "uid": "Set_VOverThold",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "无功超调限值",
+                "uid": "Set_QOverThold",
+                "unit": ""
+            }
+        ]
+    },
+    "sigYc": {
+        "sigNum": 260,
+        "sigs": [
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "系统有功",
+                "uid": "Station_P",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "系统无功",
+                "uid": "Station_Q",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "系统电压",
+                "uid": "Station_V",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "系统频率",
+                "uid": "Station_F",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "变压器容限",
+                "uid": "Station_MaxTransformerS",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "站用电",
+                "uid": "Station_StationUsedPower",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "整站充电能力",
+                "uid": "StationD_Chargecab",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "整站放电能力",
+                "uid": "StationD_Dischargecab",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "整站可增无功",
+                "uid": "StationD_MaxIncreasableQ",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "整站可减无功",
+                "uid": "StationD_MaxDecreasableQ",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "整站SOC量测",
+                "uid": "StationD_EqSocMearAll",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "整站最大充电时间",
+                "uid": "StationD_ChargeTimemax",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "整站最大放电时间",
+                "uid": "StationD_DisChargeTimemax",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS1有功调度",
+                "uid": "Dispatch_PMS1Pref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS1无功调度",
+                "uid": "Dispatch_PMS1Qref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS1有功",
+                "uid": "PMS1_P",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS1无功",
+                "uid": "PMS1_Q",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS1充电能力",
+                "uid": "PMS1_Chargecab",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS1放电能力",
+                "uid": "PMS1_Dischargecab",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS1可增无功",
+                "uid": "PMS1_MaxIncreasableQ",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS1可减无功",
+                "uid": "PMS1_MaxDecreasableQ",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS1SOC",
+                "uid": "PMS1_SOC",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS2有功调度",
+                "uid": "Dispatch_PMS2Pref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "mapChn": 23,
+                "mapChnTyp": "MI",
+                "name": "PMS2无功调度",
+                "uid": "Dispatch_PMS2Qref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS2有功",
+                "uid": "PMS2_P",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS2无功",
+                "uid": "PMS2_Q",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS2充电能力",
+                "uid": "PMS2_Chargecab",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS2放电能力",
+                "uid": "PMS2_Dischargecab",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS2可增无功",
+                "uid": "PMS2_MaxIncreasableQ",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS2可减无功",
+                "uid": "PMS2_MaxDecreasableQ",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS2SOC",
+                "uid": "PMS2_SOC",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS3有功调度",
+                "uid": "Dispatch_PMS3Pref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS3无功调度",
+                "uid": "Dispatch_PMS3Qref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS3有功",
+                "uid": "PMS3_P",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS3无功",
+                "uid": "PMS3_Q",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS3充电能力",
+                "uid": "PMS3_Chargecab",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS3放电能力",
+                "uid": "PMS3_Dischargecab",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS3可增无功",
+                "uid": "PMS3_MaxIncreasableQ",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS3可减无功",
+                "uid": "PMS3_MaxDecreasableQ",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS3SOC",
+                "uid": "PMS3_SOC",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS4有功调度",
+                "uid": "Dispatch_PMS4Pref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS4无功调度",
+                "uid": "Dispatch_PMS4Qref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS4有功",
+                "uid": "PMS4_P",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS4无功",
+                "uid": "PMS4_Q",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS4充电能力",
+                "uid": "PMS4_Chargecab",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS4放电能力",
+                "uid": "PMS4_Dischargecab",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "mapChn": 46,
+                "mapChnTyp": "MI",
+                "name": "PMS4可增无功",
+                "uid": "PMS4_MaxIncreasableQ",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "mapChn": 47,
+                "mapChnTyp": "MI",
+                "name": "PMS4可减无功",
+                "uid": "PMS4_MaxDecreasableQ",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "mapChn": 48,
+                "mapChnTyp": "MI",
+                "name": "PMS4SOC",
+                "uid": "PMS4_SOC",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "mapChn": 49,
+                "mapChnTyp": "MI",
+                "name": "PMS5有功调度",
+                "uid": "Dispatch_PMS5Pref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "mapChn": 50,
+                "mapChnTyp": "MI",
+                "name": "PMS5无功调度",
+                "uid": "Dispatch_PMS5Qref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "mapChn": 51,
+                "mapChnTyp": "MI",
+                "name": "PMS5有功",
+                "uid": "PMS5_P",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "mapChn": 52,
+                "mapChnTyp": "MI",
+                "name": "PMS5无功",
+                "uid": "PMS5_Q",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "mapChn": 53,
+                "mapChnTyp": "MI",
+                "name": "PMS5充电能力",
+                "uid": "PMS5_Chargecab",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "mapChn": 54,
+                "mapChnTyp": "MI",
+                "name": "PMS5放电能力",
+                "uid": "PMS5_Dischargecab",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "mapChn": 55,
+                "mapChnTyp": "MI",
+                "name": "PMS5可增无功",
+                "uid": "PMS5_MaxIncreasableQ",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "mapChn": 56,
+                "mapChnTyp": "MI",
+                "name": "PMS5可减无功",
+                "uid": "PMS5_MaxDecreasableQ",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "mapChn": 57,
+                "mapChnTyp": "MI",
+                "name": "PMS5SOC",
+                "uid": "PMS5_SOC",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "mapChn": 58,
+                "mapChnTyp": "MI",
+                "name": "PMS6有功调度",
+                "uid": "Dispatch_PMS6Pref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "mapChn": 59,
+                "mapChnTyp": "MI",
+                "name": "PMS6无功调度",
+                "uid": "Dispatch_PMS6Qref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "mapChn": 60,
+                "mapChnTyp": "MI",
+                "name": "PMS6有功",
+                "uid": "PMS6_P",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS6无功",
+                "uid": "PMS6_Q",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS6充电能力",
+                "uid": "PMS6_Chargecab",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS6放电能力",
+                "uid": "PMS6_Dischargecab",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS6可增无功",
+                "uid": "PMS6_MaxIncreasableQ",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS6可减无功",
+                "uid": "PMS6_MaxDecreasableQ",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS6SOC",
+                "uid": "PMS6_SOC",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS7有功调度",
+                "uid": "Dispatch_PMS7Pref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS7无功调度",
+                "uid": "Dispatch_PMS7Qref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS7有功",
+                "uid": "PMS7_P",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS7无功",
+                "uid": "PMS7_Q",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS7充电能力",
+                "uid": "PMS7_Chargecab",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS7放电能力",
+                "uid": "PMS7_Dischargecab",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS7可增无功",
+                "uid": "PMS7_MaxIncreasableQ",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS7可减无功",
+                "uid": "PMS7_MaxDecreasableQ",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS7SOC",
+                "uid": "PMS7_SOC",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS8有功调度",
+                "uid": "Dispatch_PMS8Pref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS8无功调度",
+                "uid": "Dispatch_PMS8Qref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS8有功",
+                "uid": "PMS8_P",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS8无功",
+                "uid": "PMS8_Q",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS8充电能力",
+                "uid": "PMS8_Chargecab",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS8放电能力",
+                "uid": "PMS8_Dischargecab",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS8可增无功",
+                "uid": "PMS8_MaxIncreasableQ",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS8可减无功",
+                "uid": "PMS8_MaxDecreasableQ",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS8SOC",
+                "uid": "PMS8_SOC",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS9有功调度",
+                "uid": "Dispatch_PMS9Pref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS9无功调度",
+                "uid": "Dispatch_PMS9Qref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS9有功",
+                "uid": "PMS9_P",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS9无功",
+                "uid": "PMS9_Q",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS9充电能力",
+                "uid": "PMS9_Chargecab",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS9放电能力",
+                "uid": "PMS9_Dischargecab",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS9可增无功",
+                "uid": "PMS9_MaxIncreasableQ",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS9可减无功",
+                "uid": "PMS9_MaxDecreasableQ",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS9SOC",
+                "uid": "PMS9_SOC",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS10有功调度",
+                "uid": "Dispatch_PMS10Pref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS10无功调度",
+                "uid": "Dispatch_PMS10Qref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS10有功",
+                "uid": "PMS10_P",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS10无功",
+                "uid": "PMS10_Q",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS10充电能力",
+                "uid": "PMS10_Chargecab",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS10放电能力",
+                "uid": "PMS10_Dischargecab",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS10可增无功",
+                "uid": "PMS10_MaxIncreasableQ",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS10可减无功",
+                "uid": "PMS10_MaxDecreasableQ",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS10SOC",
+                "uid": "PMS10_SOC",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS11有功调度",
+                "uid": "Dispatch_PMS11Pref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS11无功调度",
+                "uid": "Dispatch_PMS11Qref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS11有功",
+                "uid": "PMS11_P",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS11无功",
+                "uid": "PMS11_Q",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS11充电能力",
+                "uid": "PMS11_Chargecab",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS11放电能力",
+                "uid": "PMS11_Dischargecab",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS11可增无功",
+                "uid": "PMS11_MaxIncreasableQ",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS11可减无功",
+                "uid": "PMS11_MaxDecreasableQ",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS11SOC",
+                "uid": "PMS11_SOC",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS12有功调度",
+                "uid": "Dispatch_PMS12Pref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS12无功调度",
+                "uid": "Dispatch_PMS12Qref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS12有功",
+                "uid": "PMS12_P",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS12无功",
+                "uid": "PMS12_Q",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS12充电能力",
+                "uid": "PMS12_Chargecab",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS12放电能力",
+                "uid": "PMS12_Dischargecab",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS12可增无功",
+                "uid": "PMS12_MaxIncreasableQ",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS12可减无功",
+                "uid": "PMS12_MaxDecreasableQ",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS12SOC",
+                "uid": "PMS12_SOC",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS13有功调度",
+                "uid": "Dispatch_PMS13Pref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS13无功调度",
+                "uid": "Dispatch_PMS13Qref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS13有功",
+                "uid": "PMS13_P",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS13无功",
+                "uid": "PMS13_Q",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS13充电能力",
+                "uid": "PMS13_Chargecab",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS13放电能力",
+                "uid": "PMS13_Dischargecab",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS13可增无功",
+                "uid": "PMS13_MaxIncreasableQ",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS13可减无功",
+                "uid": "PMS13_MaxDecreasableQ",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PMS13SOC",
+                "uid": "PMS13_SOC",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS1有功",
+                "uid": "PCS1_P",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS1无功",
+                "uid": "PCS1_Q",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS1充电能力",
+                "uid": "PCS1_Chargecab",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS1放电能力",
+                "uid": "PCS1_Dischargecab",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS1可增无功",
+                "uid": "PCS1_MaxIncreasableQ",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS1可减无功",
+                "uid": "PCS1_MaxDecreasableQ",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "SOC1",
+                "uid": "BMS1_SOC",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "dzone": 1,
+                "name": "PCS1故障",
+                "uid": "PCS1_Fault",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "dzone": 1,
+                "name": "PCS1停机",
+                "uid": "PCS1_Stop",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "dzone": 1,
+                "name": "PCS1运行",
+                "uid": "PCS1_Run",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS2有功",
+                "uid": "PCS2_P",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS2无功",
+                "uid": "PCS2_Q",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS2充电能力",
+                "uid": "PCS2_Chargecab",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS2放电能力",
+                "uid": "PCS2_Dischargecab",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS2可增无功",
+                "uid": "PCS2_MaxIncreasableQ",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS2可减无功",
+                "uid": "PCS2_MaxDecreasableQ",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "SOC2",
+                "uid": "BMS2_SOC",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "dzone": 1,
+                "name": "PCS2故障",
+                "uid": "PCS2_Fault",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "dzone": 1,
+                "name": "PCS2停机",
+                "uid": "PCS2_Stop",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "dzone": 1,
+                "name": "PCS2运行",
+                "uid": "PCS2_Run",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS3有功",
+                "uid": "PCS3_P",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS3无功",
+                "uid": "PCS3_Q",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS3充电能力",
+                "uid": "PCS3_Chargecab",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS3放电能力",
+                "uid": "PCS3_Dischargecab",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS3可增无功",
+                "uid": "PCS3_MaxIncreasableQ",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS3可减无功",
+                "uid": "PCS3_MaxDecreasableQ",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "SOC3",
+                "uid": "BMS3_SOC",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "dzone": 1,
+                "name": "PCS3故障",
+                "uid": "PCS3_Fault",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "dzone": 1,
+                "name": "PCS3停机",
+                "uid": "PCS3_Stop",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "dzone": 1,
+                "name": "PCS3运行",
+                "uid": "PCS3_Run",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS4有功",
+                "uid": "PCS4_P",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS4无功",
+                "uid": "PCS4_Q",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS4充电能力",
+                "uid": "PCS4_Chargecab",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS4放电能力",
+                "uid": "PCS4_Dischargecab",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS4可增无功",
+                "uid": "PCS4_MaxIncreasableQ",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS4可减无功",
+                "uid": "PCS4_MaxDecreasableQ",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "SOC4",
+                "uid": "BMS4_SOC",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "dzone": 1,
+                "name": "PCS4故障",
+                "uid": "PCS4_Fault",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "dzone": 1,
+                "name": "PCS4停机",
+                "uid": "PCS4_Stop",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "dzone": 1,
+                "name": "PCS4运行",
+                "uid": "PCS4_Run",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS5有功",
+                "uid": "PCS5_P",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS5无功",
+                "uid": "PCS5_Q",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS5充电能力",
+                "uid": "PCS5_Chargecab",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS5放电能力",
+                "uid": "PCS5_Dischargecab",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS5可增无功",
+                "uid": "PCS5_MaxIncreasableQ",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS5可减无功",
+                "uid": "PCS5_MaxDecreasableQ",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "SOC5",
+                "uid": "BMS5_SOC",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "dzone": 1,
+                "name": "PCS5故障",
+                "uid": "PCS5_Fault",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "dzone": 1,
+                "name": "PCS5停机",
+                "uid": "PCS5_Stop",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "dzone": 1,
+                "name": "PCS5运行",
+                "uid": "PCS5_Run",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS6有功",
+                "uid": "PCS6_P",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS6无功",
+                "uid": "PCS6_Q",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS6充电能力",
+                "uid": "PCS6_Chargecab",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS6放电能力",
+                "uid": "PCS6_Dischargecab",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS6可增无功",
+                "uid": "PCS6_MaxIncreasableQ",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS6可减无功",
+                "uid": "PCS6_MaxDecreasableQ",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "SOC6",
+                "uid": "BMS6_SOC",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "dzone": 1,
+                "name": "PCS6故障",
+                "uid": "PCS6_Fault",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "dzone": 1,
+                "name": "PCS6停机",
+                "uid": "PCS6_Stop",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "dzone": 1,
+                "name": "PCS6运行",
+                "uid": "PCS6_Run",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS7有功",
+                "uid": "PCS7_P",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS7无功",
+                "uid": "PCS7_Q",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS7充电能力",
+                "uid": "PCS7_Chargecab",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS7放电能力",
+                "uid": "PCS7_Dischargecab",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS7可增无功",
+                "uid": "PCS7_MaxIncreasableQ",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS7可减无功",
+                "uid": "PCS7_MaxDecreasableQ",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "SOC7",
+                "uid": "BMS7_SOC",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "dzone": 1,
+                "name": "PCS7故障",
+                "uid": "PCS7_Fault",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "dzone": 1,
+                "name": "PCS7停机",
+                "uid": "PCS7_Stop",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "dzone": 1,
+                "name": "PCS7运行",
+                "uid": "PCS7_Run",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS8有功",
+                "uid": "PCS8_P",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS8无功",
+                "uid": "PCS8_Q",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS8充电能力",
+                "uid": "PCS8_Chargecab",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS8放电能力",
+                "uid": "PCS8_Dischargecab",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS8可增无功",
+                "uid": "PCS8_MaxIncreasableQ",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS8可减无功",
+                "uid": "PCS8_MaxDecreasableQ",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "SOC8",
+                "uid": "BMS8_SOC",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "dzone": 1,
+                "name": "PCS8故障",
+                "uid": "PCS8_Fault",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "dzone": 1,
+                "name": "PCS8停机",
+                "uid": "PCS8_Stop",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "dzone": 1,
+                "name": "PCS8运行",
+                "uid": "PCS8_Run",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS9有功",
+                "uid": "PCS9_P",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS9无功",
+                "uid": "PCS9_Q",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS9充电能力",
+                "uid": "PCS9_Chargecab",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS9放电能力",
+                "uid": "PCS9_Dischargecab",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS9可增无功",
+                "uid": "PCS9_MaxIncreasableQ",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS9可减无功",
+                "uid": "PCS9_MaxDecreasableQ",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "SOC9",
+                "uid": "BMS9_SOC",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "dzone": 1,
+                "name": "PCS9故障",
+                "uid": "PCS9_Fault",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "dzone": 1,
+                "name": "PCS9停机",
+                "uid": "PCS9_Stop",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "dzone": 1,
+                "name": "PCS9运行",
+                "uid": "PCS9_Run",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS10有功",
+                "uid": "PCS10_P",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS10无功",
+                "uid": "PCS10_Q",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS10充电能力",
+                "uid": "PCS10_Chargecab",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS10放电能力",
+                "uid": "PCS10_Dischargecab",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS10可增无功",
+                "uid": "PCS10_MaxIncreasableQ",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS10可减无功",
+                "uid": "PCS10_MaxDecreasableQ",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "SOC10",
+                "uid": "BMS10_SOC",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "dzone": 1,
+                "name": "PCS10故障",
+                "uid": "PCS10_Fault",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "dzone": 1,
+                "name": "PCS10停机",
+                "uid": "PCS10_Stop",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "dzone": 1,
+                "name": "PCS10运行",
+                "uid": "PCS10_Run",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS11有功",
+                "uid": "PCS11_P",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS11无功",
+                "uid": "PCS11_Q",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS11充电能力",
+                "uid": "PCS11_Chargecab",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS11放电能力",
+                "uid": "PCS11_Dischargecab",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS11可增无功",
+                "uid": "PCS11_MaxIncreasableQ",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS11可减无功",
+                "uid": "PCS11_MaxDecreasableQ",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "SOC11",
+                "uid": "BMS11_SOC",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "dzone": 1,
+                "name": "PCS11故障",
+                "uid": "PCS11_Fault",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "dzone": 1,
+                "name": "PCS11停机",
+                "uid": "PCS11_Stop",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "dzone": 1,
+                "name": "PCS11运行",
+                "uid": "PCS11_Run",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS12有功",
+                "uid": "PCS12_P",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS12无功",
+                "uid": "PCS12_Q",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS12充电能力",
+                "uid": "PCS12_Chargecab",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS12放电能力",
+                "uid": "PCS12_Dischargecab",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS12可增无功",
+                "uid": "PCS12_MaxIncreasableQ",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS12可减无功",
+                "uid": "PCS12_MaxDecreasableQ",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "SOC12",
+                "uid": "BMS12_SOC",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "dzone": 1,
+                "name": "PCS12故障",
+                "uid": "PCS12_Fault",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "dzone": 1,
+                "name": "PCS12停机",
+                "uid": "PCS12_Stop",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "dzone": 1,
+                "name": "PCS12运行",
+                "uid": "PCS12_Run",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS13有功",
+                "uid": "PCS13_P",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS13无功",
+                "uid": "PCS13_Q",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS13充电能力",
+                "uid": "PCS13_Chargecab",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS13放电能力",
+                "uid": "PCS13_Dischargecab",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS13可增无功",
+                "uid": "PCS13_MaxIncreasableQ",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "PCS13可减无功",
+                "uid": "PCS13_MaxDecreasableQ",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "dzone": 1,
+                "name": "SOC13",
+                "uid": "BMS13_SOC",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "dzone": 1,
+                "name": "PCS13故障",
+                "uid": "PCS13_Fault",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "dzone": 1,
+                "name": "PCS13停机",
+                "uid": "PCS13_Stop",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "dzone": 1,
+                "name": "PCS13运行",
+                "uid": "PCS13_Run",
+                "unit": ""
+            }
+        ]
+    },
+    "sigYk": {
+        "sigNum": 13,
+        "sigs": [
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "name": "PCS1启停设置",
+                "uid": "PCS1_SST",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "name": "PCS2启停设置",
+                "uid": "PCS2_SST",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "name": "PCS3启停设置",
+                "uid": "PCS3_SST",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "name": "PCS4启停设置",
+                "uid": "PCS4_SST",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "name": "PCS5启停设置",
+                "uid": "PCS5_SST",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "name": "PCS6启停设置",
+                "uid": "PCS6_SST",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "name": "PCS7启停设置",
+                "uid": "PCS7_SST",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "name": "PCS8启停设置",
+                "uid": "PCS8_SST",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "name": "PCS9启停设置",
+                "uid": "PCS9_SST",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "name": "PCS10启停设置",
+                "uid": "PCS10_SST",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "name": "PCS11启停设置",
+                "uid": "PCS11_SST",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "name": "PCS12启停设置",
+                "uid": "PCS12_SST",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "name": "PCS13启停设置",
+                "uid": "PCS13_SST",
+                "unit": ""
+            }
+        ]
+    },
+    "sigYt": {
+        "sigNum": 71,
+        "sigs": [
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "name": "功能策略启停调度",
+                "uid": "Dispatch_SSTRef",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "name": "测试模式调度",
+                "uid": "Dispatch_TestModeRef",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "测试频率调度",
+                "uid": "Dispatch_TsetSysFref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "name": "测试模式增负荷",
+                "uid": "Dispatch_TestModeIncr",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "name": "测试模式减负荷",
+                "uid": "Dispatch_TsetModeRedc",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "增负荷步长",
+                "uid": "Dispatch_TestModeIncrStep",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "减负荷步长",
+                "uid": "Dispatch_TsetModeRedcStep",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "name": "模拟频率监测模式",
+                "uid": "Dispatch_TsetAFMM",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "有功调度",
+                "uid": "Dispatch_Pref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "电压调度",
+                "uid": "Dispatch_Vref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "无功调度",
+                "uid": "Dispatch_Qref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "调度来源",
+                "uid": "Dispatch_Source",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "精准性切负荷调度",
+                "uid": "Dispatch_Load_shed",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "一次调频调度",
+                "uid": "Dispatch_Pfmref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "功率因数调度",
+                "uid": "Dispatch_Pfcref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "name": "本侧主备机设置",
+                "uid": "ScstatuYT",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "name": "本侧协控硬件故障",
+                "uid": "HwfatYT",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "name": "本侧协控通讯故障",
+                "uid": "ComfatYT",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "name": "本侧协控检修",
+                "uid": "OverhaulYT",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "子控1有功设置",
+                "uid": "PMS1_Pref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "子控1无功设置",
+                "uid": "PMS1_Qref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "子控2有功设置",
+                "uid": "PMS2_Pref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "子控2无功设置",
+                "uid": "PMS2_Qref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "子控3有功设置",
+                "uid": "PMS3_Pref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "子控3无功设置",
+                "uid": "PMS3_Qref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "子控4有功设置",
+                "uid": "PMS4_Pref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "子控4无功设置",
+                "uid": "PMS4_Qref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "子控5有功设置",
+                "uid": "PMS5_Pref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "子控5无功设置",
+                "uid": "PMS5_Qref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "子控6有功设置",
+                "uid": "PMS6_Pref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "子控6无功设置",
+                "uid": "PMS6_Qref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "子控7有功设置",
+                "uid": "PMS7_Pref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "子控7无功设置",
+                "uid": "PMS7_Qref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "子控8有功设置",
+                "uid": "PMS8_Pref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "子控8无功设置",
+                "uid": "PMS8_Qref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "子控9有功设置",
+                "uid": "PMS9_Pref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "子控9无功设置",
+                "uid": "PMS9_Qref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "子控10有功设置",
+                "uid": "PMS10_Pref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "子控10无功设置",
+                "uid": "PMS10_Qref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "子控11有功设置",
+                "uid": "PMS11_Pref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "子控11无功设置",
+                "uid": "PMS11_Qref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "子控12有功设置",
+                "uid": "PMS12_Pref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "子控12无功设置",
+                "uid": "PMS12_Qref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "子控13有功设置",
+                "uid": "PMS13_Pref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "子控13无功设置",
+                "uid": "PMS13_Qref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "PCS1有功设置",
+                "uid": "PCS1_Pref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "PCS1无功设置",
+                "uid": "PCS1_Qref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "PCS2有功设置",
+                "uid": "PCS2_Pref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "PCS2无功设置",
+                "uid": "PCS2_Qref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "PCS3有功设置",
+                "uid": "PCS3_Pref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "PCS3无功设置",
+                "uid": "PCS3_Qref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "PCS4有功设置",
+                "uid": "PCS4_Pref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "PCS4无功设置",
+                "uid": "PCS4_Qref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "PCS5有功设置",
+                "uid": "PCS5_Pref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "PCS5无功设置",
+                "uid": "PCS5_Qref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "PCS6有功设置",
+                "uid": "PCS6_Pref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "PCS6无功设置",
+                "uid": "PCS6_Qref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "PCS7有功设置",
+                "uid": "PCS7_Pref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "PCS7无功设置",
+                "uid": "PCS7_Qref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "PCS8有功设置",
+                "uid": "PCS8_Pref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "PCS8无功设置",
+                "uid": "PCS8_Qref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "PCS9有功设置",
+                "uid": "PCS9_Pref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "PCS9无功设置",
+                "uid": "PCS9_Qref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "PCS10有功设置",
+                "uid": "PCS10_Pref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "PCS10无功设置",
+                "uid": "PCS10_Qref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "PCS11有功设置",
+                "uid": "PCS11_Pref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "PCS11无功设置",
+                "uid": "PCS11_Qref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "PCS12有功设置",
+                "uid": "PCS12_Pref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "PCS12无功设置",
+                "uid": "PCS12_Qref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "PCS13有功设置",
+                "uid": "PCS13_Pref",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "FLOAT",
+                "name": "PCS13无功设置",
+                "uid": "PCS13_Qref",
+                "unit": ""
+            }
+        ]
+    },
+    "sigYx": {
+        "sigNum": 12,
+        "sigs": [
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "name": "主备机状态",
+                "uid": "ScstatuYX",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "name": "协控硬件故障",
+                "uid": "HwfatYX",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "name": "协控通讯故障",
+                "uid": "ComfatYX",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "name": "协控检修",
+                "uid": "OverhaulYX",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "name": "协控就地模式",
+                "uid": "LocalYX",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "name": "协控远程模式",
+                "uid": "RemoteYX",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "name": "协控告警",
+                "uid": "AlnotYX",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "mapChn": 13,
+                "mapChnTyp": "MI",
+                "name": "协控测试状态",
+                "uid": "RunTestYX",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "mapChn": 14,
+                "mapChnTyp": "MI",
+                "name": "对侧主备状态",
+                "uid": "OsScstatuYX",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "mapChn": 15,
+                "mapChnTyp": "MI",
+                "name": "对侧硬件故障",
+                "uid": "OsHwfatYX",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "mapChn": 16,
+                "mapChnTyp": "MI",
+                "name": "对侧通讯故障",
+                "uid": "OsComfatYX",
+                "unit": ""
+            },
+            {
+                "defval": 0,
+                "dtype": "INT",
+                "name": "对侧检修",
+                "uid": "OsOverhaulYX",
+                "unit": ""
+            }
+        ]
+    },
+    "sys": {
+        "clkSrc": 0,
+        "platform": "LYPS001",
+        "recordATime": 60,
+        "recordBTime": 1000,
+        "savRate": 4000
+    },
+    "tbis": [
+        {
+            "debounce": 5000,
+            "index": 1
+        },
+        {
+            "debounce": 5000,
+            "index": 2
+        },
+        {
+            "debounce": 5000,
+            "index": 3
+        },
+        {
+            "debounce": 5000,
+            "index": 4
+        },
+        {
+            "debounce": 5000,
+            "index": 5
+        },
+        {
+            "debounce": 5000,
+            "index": 6
+        },
+        {
+            "debounce": 5000,
+            "index": 7
+        },
+        {
+            "debounce": 5000,
+            "index": 8
+        },
+        {
+            "debounce": 5000,
+            "index": 9
+        },
+        {
+            "debounce": 5000,
+            "index": 10
+        },
+        {
+            "debounce": 5000,
+            "index": 11
+        },
+        {
+            "debounce": 5000,
+            "index": 12
+        },
+        {
+            "debounce": 5000,
+            "index": 13
+        }
+    ],
+    "tbos": [
+        {
+            "index": 1,
+            "mapChn": 1
+        },
+        {
+            "index": 2,
+            "mapChn": 2
+        },
+        {
+            "index": 3,
+            "mapChn": 3
+        },
+        {
+            "index": 4,
+            "mapChn": 4
+        },
+        {
+            "index": 5,
+            "mapChn": 5
+        }
+    ]
+}

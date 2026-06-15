@@ -1,0 +1,12 @@
+DEV_SYMBOL( AI1 ) 	/* AI通道1 */
+DEV_SYMBOL( AI2 ) 	/* AI通道2 */
+DEV_SYMBOL( AI3 ) 	/* AI通道3 */
+DEV_SYMBOL( AI4 ) 	/* AI通道4 */
+DEV_SYMBOL( AI5 ) 	/* AI通道5 */
+DEV_SYMBOL( AI6 ) 	/* AI通道6 */
+DEV_SYMBOL( AI7 ) 	/* AI通道7 */
+DEV_SYMBOL( AI8 ) 	/* AI通道8 */
+DEV_SYMBOL( AI9 ) 	/* AI通道9 */
+DEV_SYMBOL( AI10 ) 	/* AI通道10 */
+DEV_SYMBOL( AI11 ) 	/* AI通道11 */
+DEV_SYMBOL( AI12 ) 	/* AI通道12 */
